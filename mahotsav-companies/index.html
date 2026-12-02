@@ -39,15 +39,19 @@
         .button:focus-visible, a:focus-visible { outline: 3px solid #174b9a; outline-offset: 3px; }
         .jobs { padding-block: 48px 56px; }
         .section-intro { color: #506274; }
-        .job-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-        .job-card { padding: 22px; background: #fff; border: 1px solid #dce8e1; border-radius: 14px; box-shadow: 0 4px 14px rgba(16, 51, 35, .05); }
+        .job-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+        .job-card { min-width: 0; padding: 24px; background: #fff; border: 1px solid #d6e8dd; border-top: 4px solid #07864d; border-radius: 14px; box-shadow: 0 4px 14px rgba(16, 51, 35, .05); }
         .company-logo { display: block; width: 120px; height: 56px; margin-bottom: 14px; object-fit: contain; object-position: left center; }
         .company-logo--dark { padding: 8px; border-radius: 6px; background: #172433; }
-        .job-card h3 { margin-bottom: 6px; font-size: 1.2rem; }
-        .role { color: #087c53; font-weight: 700; margin-bottom: 16px; }
-        .job-card dl { margin: 0; }
-        .job-card dl > div + div { margin-top: 12px; }
-        .job-card dd { font-weight: 500; }
+        .job-card h3 { margin-bottom: 14px; font-size: 1.2rem; line-height: 1.35; }
+        .job-card h3 span { display: block; margin-top: 3px; color: #506274; font-size: .9rem; font-weight: 600; overflow-wrap: anywhere; }
+        .role { margin-bottom: 18px; color: #075a38; font-size: 1.05rem; font-weight: 750; line-height: 1.45; }
+        .job-card dl { display: grid; gap: 10px; margin: 0; }
+        .job-card dl > div { padding: 12px 14px; border-radius: 9px; background: #f4f8f6; }
+        .job-card dl > div:last-child { background: #e5f5e9; }
+        .job-card dt { font-size: .85rem; }
+        .job-card dd { margin-top: 3px; font-size: 1rem; font-weight: 650; line-height: 1.45; overflow-wrap: anywhere; }
+        .job-card dl > div:last-child dd { color: #075a38; font-size: 1.05rem; font-weight: 750; }
         .note { margin: 24px 0 0; color: #506274; }
         footer { padding: 22px 0; border-top: 1px solid #dce8e1; color: #506274; }
         footer p { margin: 0; }
@@ -59,6 +63,7 @@
             .hero { padding: 36px 0; }
             .facts, .job-grid { grid-template-columns: 1fr; }
             .jobs { padding-block: 36px; }
+            .job-card { padding: 20px; }
         }
     </style>
 </head>
