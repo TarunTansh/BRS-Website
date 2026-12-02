@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="description" content="लखनऊ में 16 दिसंबर 2026 के भारत रोजगार महोत्सव में देश और विदेश में रोजगार के अवसरों और भाग लेने वाली कंपनियों की जानकारी।">
-    <title>16 दिसंबर रोजगार महोत्सव | भारत रोजगार सेवा</title>
+    <title>भारत रोजगार महोत्सव - लखनऊ संस्करण | भारत रोजगार सेवा</title>
     <link rel="icon" type="image/png" href="../assets/brs-only-logo.png">
     <style>
         :root {
@@ -38,6 +38,15 @@
         .fact .map-status { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: #f4f8f6; color: #506274; font-size: .9rem; font-weight: 600; }
         dt { font-weight: 700; color: #506274; font-size: .9rem; }
         dd { margin: 4px 0 0; font-weight: 700; }
+        .job-overview { margin-bottom: 24px; padding: 24px; border: 1px solid #d6e8dd; border-radius: 14px; background: #fff; box-shadow: 0 4px 14px rgba(16, 51, 35, .05); }
+        .job-overview h2 { margin-bottom: 18px; color: #172433; font-size: 1.3rem; line-height: 1.35; }
+        .job-overview dl { display: grid; grid-template-columns: 1fr 1.45fr 1fr; gap: 12px; margin: 0; }
+        .job-overview dl > div { min-width: 0; padding: 16px; border: 1px solid #e0ece4; border-radius: 12px; background: #f7faf8; }
+        .job-overview dl > div:first-child { border-color: #bde2c8; background: #e5f5e9; }
+        .job-overview dt { display: flex; align-items: center; gap: 9px; color: #075a38; font-size: .95rem; }
+        .overview-icon { display: grid; flex: 0 0 34px; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: #fff; font-size: 1.15rem; }
+        .job-overview dd { margin-top: 12px; color: #172433; font-size: 1rem; font-weight: 650; line-height: 1.5; overflow-wrap: anywhere; }
+        .job-overview dl > div:first-child dd { color: #075a38; font-size: 1.1rem; font-weight: 750; }
         .actions { display: flex; flex-wrap: wrap; gap: 12px; }
         .button { display: inline-block; padding: 12px 20px; border: 2px solid #07864d; border-radius: 10px; background: #07864d; color: #fff; font-weight: 700; text-decoration: none; }
         .button.secondary { background: #fff; color: #087c53; }
@@ -66,9 +75,10 @@
         @media (max-width: 650px) {
             .shell { padding: 0 16px; }
             .hero { padding: 36px 0; }
-            .facts, .job-grid { grid-template-columns: 1fr; }
+            .facts, .job-grid, .job-overview dl { grid-template-columns: 1fr; }
             .jobs { padding-block: 36px; }
             .job-card { padding: 20px; }
+            .job-overview { padding: 20px; }
         }
     </style>
 </head>
@@ -86,9 +96,9 @@
         <section class="hero">
             <div class="shell">
                 <img class="event-poster" src="../assets/job-fair-16-december-2026-poster.jpg" width="768" height="668" alt="रोजगार संगम और भारत रोजगार महोत्सव का पोस्टर, आयोजक डॉ. राजेश्वर सिंह">
-                <p class="opportunities-highlight">लखनऊ में भारत रोजगार महोत्सव देश और विदेश में रोजगार के अवसरों के लिए है।</p>
-                <p class="eyebrow">रोजगार संगम &middot; भारत रोजगार महोत्सव</p>
-                <h1>16 दिसंबर रोजगार महोत्सव</h1>
+                <p class="opportunities-highlight">भारत रोजगार महोत्सव - देश-विदेश में रोजगार के अवसर</p>
+                <p class="eyebrow">रोजगार संगम &ndash; उत्तर प्रदेश सरकार</p>
+                <h1>भारत रोजगार महोत्सव - लखनऊ संस्करण</h1>
                 <p class="intro">नीचे भाग लेने वाली कंपनियों, पदों, कार्यस्थलों और मासिक वेतन की जानकारी देखें।</p>
                 <p class="intro"><strong>रोजगार संगम उत्तर प्रदेश सरकार की एक सरकारी पहल है, जिसका संचालन प्रशिक्षण एवं सेवायोजन विभाग द्वारा किया जाता है।</strong></p>
                 <dl class="facts">
@@ -106,6 +116,14 @@
                         <dd class="map-status">गूगल मैप लिंक: जल्द उपलब्ध होगा</dd>
                     </div>
                 </dl>
+                <section class="job-overview" aria-labelledby="job-overview-title">
+                    <h2 id="job-overview-title">नौकरियों का सारांश</h2>
+                    <dl>
+                        <div><dt><span class="overview-icon" aria-hidden="true">💰</span> वेतन</dt><dd>₹10,000 से ₹31,000 तक प्रति माह</dd></div>
+                        <div><dt><span class="overview-icon" aria-hidden="true">🎓</span> शैक्षणिक योग्यता</dt><dd>10वीं / 12वीं / ITI / Diploma / Graduation / Post Graduation / BE / B.Tech</dd></div>
+                        <div><dt><span class="overview-icon" aria-hidden="true">👔</span> अनुभव</dt><dd>फ्रेशर्स और अनुभवी दोनों आवेदन कर सकते हैं।</dd></div>
+                    </dl>
+                </section>
                 <div class="actions">
                     <a class="button" href="#jobs">भाग लेने वाली कंपनियां देखें</a>
                     <a class="button secondary" href="https://rojgaarsangam.up.gov.in/" target="_blank" rel="noopener noreferrer">रोजगार संगम पर पंजीकरण करें</a>
