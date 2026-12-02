@@ -8,6 +8,11 @@
     <meta name="description" content="लखनऊ में 16 दिसंबर 2026 के भारत रोजगार महोत्सव में देश और विदेश में रोजगार के अवसरों और भाग लेने वाली कंपनियों की जानकारी।">
     <title>भारत रोजगार महोत्सव - लखनऊ संस्करण | भारत रोजगार सेवा</title>
     <link rel="icon" type="image/png" href="../assets/brs-only-logo.png">
+    <script>
+        if (new URLSearchParams(window.location.search).get('r') === '1') {
+            document.documentElement.dataset.registration = 'show';
+        }
+    </script>
     <style>
         :root {
             color-scheme: light;
@@ -51,6 +56,10 @@
         .button { display: inline-block; padding: 12px 20px; border: 2px solid #07864d; border-radius: 10px; background: #07864d; color: #fff; font-weight: 700; text-decoration: none; }
         .button.secondary { background: #fff; color: #087c53; }
         .button:focus-visible, a:focus-visible { outline: 3px solid #174b9a; outline-offset: 3px; }
+        html:not([data-registration="show"]) [data-registration-option] { display: none; }
+        .whatsapp-registration { margin-top: 20px; padding: 20px 24px; border: 1px solid #bde2c8; border-radius: 14px; background: #e5f5e9; }
+        .whatsapp-registration h2 { margin-bottom: 6px; color: #075a38; font-size: 1.2rem; }
+        .whatsapp-registration p { margin-bottom: 14px; }
         .jobs { padding-block: 48px 56px; }
         .section-intro { color: #506274; }
         .job-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -126,8 +135,13 @@
                 </section>
                 <div class="actions">
                     <a class="button" href="#jobs">भाग लेने वाली कंपनियां देखें</a>
-                    <a class="button secondary" href="https://rojgaarsangam.up.gov.in/" target="_blank" rel="noopener noreferrer">रोजगार संगम पर पंजीकरण करें</a>
+                    <a class="button secondary" data-registration-option href="https://rojgaarsangam.up.gov.in/" target="_blank" rel="noopener noreferrer">रोजगार संगम पर पंजीकरण करें</a>
                 </div>
+                <section class="whatsapp-registration" data-registration-option aria-labelledby="whatsapp-registration-title">
+                    <h2 id="whatsapp-registration-title">व्हाट्सऐप से पंजीकरण</h2>
+                    <p><strong>9993335498</strong> पर व्हाट्सऐप में <strong lang="en">LUCKNOW ROJGAR</strong> भेजें।</p>
+                    <a class="button" href="https://wa.me/919993335498?text=LUCKNOW%20ROJGAR" target="_blank" rel="noopener noreferrer">व्हाट्सऐप पर संदेश भेजें</a>
+                </section>
             </div>
         </section>
 
