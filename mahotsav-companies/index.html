@@ -30,6 +30,7 @@
         .brand { display: flex; align-items: center; gap: 12px; padding: 14px 0; color: #172433; font-weight: 800; text-decoration: none; }
         .brand img { width: 48px; height: 48px; object-fit: contain; }
         .hero { padding: 52px 0; background: linear-gradient(135deg, #eaf9ef, #f8fbff); }
+        .free-notice { max-width: 768px; margin: 0 auto 20px; padding: 16px 20px; border: 2px solid #b52d26; border-radius: 12px; background: #fff3f1; color: #b71c1c; font-size: clamp(1.2rem, 3vw, 1.5rem); font-weight: 800; line-height: 1.4; text-align: center; }
         .event-poster { width: min(100%, 768px); aspect-ratio: 768 / 668; overflow: hidden; margin: 0 auto 32px; border-radius: 14px; box-shadow: 0 8px 24px rgba(16, 51, 35, .12); }
         .event-poster img { display: block; width: 100%; height: auto; }
         .opportunities-highlight { max-width: 768px; margin: 0 auto 32px; padding: 20px 24px; border-left: 5px solid #07864d; border-radius: 12px; background: #e0f6e8; color: #075a38; font-size: clamp(1.25rem, 3vw, 1.65rem); font-weight: 800; line-height: 1.4; }
@@ -107,6 +108,7 @@
         @media (max-width: 650px) {
             .shell { padding: 0 16px; }
             .hero { padding: 36px 0; }
+            .free-notice { padding: 12px 10px; font-size: 1rem; }
             .facts, .job-grid, .job-overview dl { grid-template-columns: 1fr; }
             .jobs { padding-block: 36px; }
             .job-card { padding: 20px; }
@@ -127,13 +129,13 @@
     <main class="open-page">
         <section class="hero">
             <div class="shell">
+                <p class="free-notice">यह रोजगार महोत्सव पूरी तरह निःशुल्क है।</p>
                 <div class="event-poster">
                     <img src="../assets/mahotsav-lucknow-poster-dec-2026.png" width="768" height="768" alt="रोजगार संगम और भारत रोजगार महोत्सव का पोस्टर, आयोजक डॉ. राजेश्वर सिंह">
                 </div>
                 <p class="opportunities-highlight">भारत रोजगार महोत्सव - देश-विदेश में रोजगार के अवसर</p>
                 <p class="eyebrow">रोजगार संगम &ndash; उत्तर प्रदेश सरकार</p>
                 <h1>भारत रोजगार महोत्सव - लखनऊ</h1>
-                <p class="intro"><strong>यह रोजगार महोत्सव पूरी तरह निःशुल्क है।</strong></p>
                 <p class="intro">नीचे भाग लेने वाली कंपनियों, पदों, कार्यस्थलों और वेतन की जानकारी देखें।</p>
                 <p class="intro">रोजगार संगम उत्तर प्रदेश सरकार की एक सरकारी पहल है, जिसका संचालन प्रशिक्षण एवं सेवायोजन विभाग द्वारा किया जाता है।</p>
                 <a class="button jobs-link" href="#jobs">कंपनियां और नौकरियां देखें</a>
