@@ -825,6 +825,16 @@ body {
     backdrop-filter: blur(8px);
 }
 
+.event-item--online {
+    background: rgba(96, 165, 250, 0.18);
+    border-color: rgba(147, 197, 253, 0.42);
+}
+
+.event-item.event-item--online:hover {
+    background: rgba(96, 165, 250, 0.26);
+    border-color: rgba(191, 219, 254, 0.6);
+}
+
 .event-item:hover {
     background: rgba(255, 255, 255, 0.18);
     transform: translateY(-4px);
@@ -847,6 +857,14 @@ body {
     font-size: 13px;
     opacity: 0.9;
     font-weight: 500;
+}
+
+.event-item .event-details {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .mahotsav-companies-logos {
