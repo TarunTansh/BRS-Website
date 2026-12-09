@@ -1,25 +1,533 @@
 <!DOCTYPE html>
-<html lang="hi">
+<!-- To close this page, change data-fair-status from "open" to "closed" and redeploy. -->
+<html lang="hi" data-fair-status="open">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Coming Soon | भारत रोजगार सेवा</title>
-    <style>
-        body {
-            display: grid;
-            min-height: 100vh;
-            margin: 0;
-            place-items: center;
-            background: #f4f8f6;
-            color: #172433;
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="सभी कंपनियों, महोत्सव स्थल पर इंटरव्यू डेस्क, नौकरी के स्थान, वेतन और योग्यता की जानकारी।">
+    <meta property="og:title" content="भारत रोजगार महोत्सव - लखनऊ | भारत रोजगार सेवा">
+    <meta property="og:description" content="सभी कंपनियों, महोत्सव स्थल पर इंटरव्यू डेस्क, नौकरी के स्थान, वेतन और योग्यता की जानकारी।">
+    <meta property="og:image" content="https://bharatrojgarsewa.com/assets/mahotsav-lucknow-poster-dec-2026.png">
+    <meta name="twitter:title" content="भारत रोजगार महोत्सव - लखनऊ | भारत रोजगार सेवा">
+    <meta name="twitter:description" content="सभी कंपनियों, महोत्सव स्थल पर इंटरव्यू डेस्क, नौकरी के स्थान, वेतन और योग्यता की जानकारी।">
+    <meta name="twitter:image" content="https://bharatrojgarsewa.com/assets/mahotsav-lucknow-poster-dec-2026.png">
+    <title>भारत रोजगार महोत्सव - लखनऊ | भारत रोजगार सेवा</title>
+    <link rel="icon" type="image/png" href="../assets/brs-only-logo.png">
+    <script>
+        if (new URLSearchParams(window.location.search).get('r') === '1') {
+            document.documentElement.dataset.registration = 'show';
         }
-        h1 { font-size: clamp(2rem, 8vw, 4rem); }
+    </script>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: #172433;
+            background: #f4f8f6;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; line-height: 1.55; }
+        a { color: #087c53; }
+        .shell { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+        .header { background: #fff; border-bottom: 1px solid #dce8e1; }
+        .brand { display: flex; align-items: center; gap: 12px; padding: 14px 0; color: #172433; font-weight: 800; text-decoration: none; }
+        .brand img { width: 48px; height: 48px; object-fit: contain; }
+        .hero { padding: 52px 0; background: linear-gradient(135deg, #eaf9ef, #f8fbff); }
+        .free-notice { max-width: 768px; margin: 0 auto 20px; padding: 16px 20px; border: 2px solid #b52d26; border-radius: 12px; background: #fff3f1; color: #b71c1c; font-size: clamp(1.2rem, 3vw, 1.5rem); font-weight: 800; line-height: 1.4; text-align: center; }
+        .opportunities-highlight { max-width: 768px; margin: 0 auto 32px; padding: 20px 24px; border-left: 5px solid #07864d; border-radius: 12px; background: #e0f6e8; color: #075a38; font-size: clamp(1.25rem, 3vw, 1.65rem); font-weight: 800; line-height: 1.4; }
+        .eyebrow { margin: 0 0 8px; color: #087c53; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+        h1, h2, h3, p { margin-top: 0; }
+        h1 { max-width: 800px; margin-bottom: 12px; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.12; }
+        .intro { max-width: 720px; margin-bottom: 24px; font-size: 1.1rem; color: #44566a; }
+        .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 0 0 24px; }
+        .fact { min-width: 0; padding: 18px 20px; border: 1px solid #d6e8dd; border-top: 4px solid #07864d; border-radius: 14px; background: #fff; box-shadow: 0 4px 14px rgba(16, 51, 35, .05); }
+        .fact dt { display: flex; align-items: center; gap: 9px; color: #075a38; font-size: .95rem; }
+        .fact-icon { display: grid; flex: 0 0 34px; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: #e5f5e9; }
+        .fact-icon svg { width: 19px; height: 19px; }
+        .fact dd { margin-top: 12px; font-size: 1.1rem; line-height: 1.45; overflow-wrap: anywhere; }
+        .fact .venue-address { font-weight: 400; }
+        .fact .assistance-contact { margin-top: 1.5em; font-size: .95rem; font-weight: 400; }
+        .fact .map-status { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: #f4f8f6; color: #506274; font-size: .9rem; font-weight: 600; }
+        .fact .map-status a { display: inline-block; padding: 10px 16px; border-radius: 8px; background: #07864d; color: #fff; font-weight: 800; text-decoration: none; box-shadow: 0 3px 8px rgba(7, 134, 77, .22); }
+        .fact .map-status a:hover, .fact .map-status a:focus-visible { background: #056b3d; text-decoration: underline; }
+        dt { font-weight: 700; color: #506274; font-size: .9rem; }
+        dd { margin: 4px 0 0; font-weight: 700; }
+        .button { display: inline-block; padding: 12px 20px; border: 2px solid #07864d; border-radius: 10px; background: #07864d; color: #fff; font-weight: 700; text-decoration: none; }
+        .button:focus-visible, a:focus-visible { outline: 3px solid #174b9a; outline-offset: 3px; }
+        html:not([data-registration="show"]) [data-registration-option] { display: none; }
+        .whatsapp-registration { margin-top: 20px; padding: 20px 24px; border: 3px solid #c62828; border-radius: 14px; background: #fff1f0; }
+        .whatsapp-registration h2 { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; color: #b71c1c; font-size: 1.2rem; }
+        .whatsapp-icon { flex: 0 0 36px; width: 36px; height: 36px; color: #25d366; }
+        .whatsapp-registration p { margin-bottom: 14px; }
+        .jobs { padding-block: 48px 56px; }
+        .section-intro { color: #506274; }
+        .job-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+        .job-card { min-width: 0; padding: 24px; background: #fff; border: 1px solid #d6e8dd; border-top: 4px solid #07864d; border-radius: 14px; box-shadow: 0 4px 14px rgba(16, 51, 35, .05); }
+        .job-card--overseas { border-top-color: #c62828; }
+        .job-card--featured { grid-column: 1 / -1; border-color: #e8c1bd; border-top-color: #c62828; background: #fff9f8; }
+        .job-card--featured .featured-label { display: inline-block; margin-bottom: 12px; padding: 4px 10px; border-radius: 6px; background: #fce8e6; color: #84241f; font-size: .9rem; font-weight: 700; }
+        .job-card--featured ul { margin: 8px 0 0; padding-left: 1.3em; }
+        .job-card--featured li + li { margin-top: 6px; }
+        .job-card--overseas .ra-note { margin: 10px 0 0; color: #84241f; font-size: .9rem; font-weight: 700; line-height: 1.45; }
+        .job-card--overseas .ln-number { display: inline-block; font-size: .78rem; overflow-wrap: anywhere; }
+        .company-logo { display: block; width: 120px; height: 56px; margin-bottom: 14px; object-fit: contain; object-position: left center; }
+        .company-logo--dark { padding: 8px; border-radius: 6px; background: #172433; }
+        .job-card h3 { margin-bottom: 14px; font-size: 1.2rem; line-height: 1.35; }
+        .job-card h3 span { display: block; margin-top: 3px; color: #506274; font-size: .9rem; font-weight: 600; overflow-wrap: anywhere; }
+        .desk-label { margin: 0 0 18px; }
+        .desk-label-top { position: relative; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 4px 8px 14px; }
+        .desk-label-top::after { position: absolute; right: 7%; bottom: 0; left: 7%; height: 6px; border-radius: 50%; background: #f58200; content: ""; }
+        .desk-label-title { color: #082b68; font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 900; line-height: 1; }
+        .desk-number { display: grid; flex: 0 0 64px; place-items: center; width: 64px; aspect-ratio: 1; border: 5px solid #ffd400; border-radius: 50%; background: #c90012; color: #fff; font-size: 2.5rem; font-weight: 900; line-height: 1; box-shadow: 0 2px 6px rgba(8, 43, 104, .2); }
+        .desk-employer { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px 14px; border-radius: 15px; background: #082b68; color: #fff; }
+        .desk-employer-icon { flex: 0 0 38px; width: 38px; height: 38px; color: #fff; }
+        .desk-employer-divider { flex: 0 0 2px; align-self: stretch; background: rgba(255, 255, 255, .8); }
+        .desk-employer-text { display: grid; flex: 1; gap: 2px; text-align: center; font-size: clamp(1rem, 2.2vw, 1.45rem); font-weight: 800; line-height: 1.2; }
+        .desk-employer-hi { color: #ffd400; }
+        .desk-employer-en { color: #fff; }
+        .role { margin-bottom: 18px; color: #075a38; font-size: 1.05rem; font-weight: 650; line-height: 1.45; }
+        .job-card dl { display: grid; gap: 10px; margin: 0; }
+        .job-card dl > div { padding: 12px 14px; border-radius: 9px; background: #f4f8f6; }
+        .job-card dl > div:nth-child(2) { background: #e5f5e9; }
+        .job-card dt { font-size: .85rem; }
+        .job-card dd { margin-top: 3px; font-size: 1rem; font-weight: 400; line-height: 1.45; overflow-wrap: anywhere; }
+        .job-card dd ul { margin: 0; padding-left: 1.25em; }
+        .job-card dd li + li { margin-top: 4px; }
+        .job-card dl > div:nth-child(2) dd { color: #075a38; font-size: 1.05rem; font-weight: 750; }
+        .note { margin: 24px 0 0; color: #506274; }
+        .fee-notice { margin-top: 24px; padding: 18px 20px; border: 1px solid #dce8e1; border-radius: 12px; background: #f7faf8; color: #506274; line-height: 1.45; }
+        .fee-notice p { margin: 0; }
+        .fee-notice p + p { margin-top: 8px; }
+        .fee-notice strong { font-weight: 800; }
+        footer { padding: 22px 0; border-top: 1px solid #dce8e1; color: #506274; }
+        footer .shell { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+        footer p { margin: 0; }
+        footer .psvc-widget { font-size: 6px !important; }
+        .closed-page { display: none; padding-block: 64px; }
+        html[data-fair-status="closed"] .open-page { display: none; }
+        html[data-fair-status="closed"] .closed-page { display: block; }
+        @media (max-width: 650px) {
+            .shell { padding: 0 16px; }
+            .hero { padding: 36px 0; }
+            .free-notice { padding: 12px 10px; font-size: 1rem; }
+            .facts, .job-grid { grid-template-columns: 1fr; }
+            .jobs { padding-block: 36px; }
+            .job-card { padding: 20px; }
+        }
     </style>
 </head>
 <body>
-    <main>
-        <h1>Coming Soon</h1>
+    <header class="header">
+        <div class="shell">
+            <a class="brand" href="../index-hi.html">
+                <img src="../assets/brs-only-logo.png" alt="">
+                <span>भारत रोजगार सेवा</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="open-page">
+        <section class="hero">
+            <div class="shell">
+                <p class="free-notice">यह रोजगार महोत्सव पूरी तरह निःशुल्क है।</p>
+                <p class="opportunities-highlight">भारत रोजगार महोत्सव - देश-विदेश में रोजगार के अवसर</p>
+                <p class="eyebrow">रोजगार संगम &ndash; उत्तर प्रदेश सरकार</p>
+                <h1>भारत रोजगार महोत्सव - लखनऊ</h1>
+                <p class="intro">सभी कंपनियों, महोत्सव स्थल पर इंटरव्यू डेस्क, नौकरी के स्थान, वेतन और योग्यता की जानकारी।</p>
+                <dl class="facts">
+                    <div class="fact">
+                        <dt><span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg></span>तारीख</dt>
+                        <dd><time datetime="2026-12-16">बुधवार, 16 दिसंबर 2026</time></dd>
+                    </div>
+                    <div class="fact">
+                        <dt><span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>समय</dt>
+                        <dd>सुबह 9:00 बजे से</dd>
+                        <dd class="assistance-contact">किसी भी सहायता के लिए संपर्क करें: यूसुफ &ndash; <a href="tel:9336224197">9336224197</a> / हेमा &ndash; <a href="tel:6391723653">6391723653</a></dd>
+                    </div>
+                    <div class="fact">
+                        <dt><span class="fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>स्थान / पता</dt>
+                        <dd class="venue-address">SKD Academy, 2D/HS, 1, Vrindavan Yojna-2, Sector 2, Vrindavan Colony, Lucknow, Uttar Pradesh</dd>
+                        <dd class="map-status"><a href="https://maps.app.goo.gl/SeoMTkeeqjL5Y51z6" target="_blank" rel="noopener noreferrer">गूगल मैप पर स्थान देखें</a></dd>
+                    </div>
+                </dl>
+                <section class="whatsapp-registration" data-registration-option aria-labelledby="whatsapp-registration-title">
+                    <h2 id="whatsapp-registration-title"><svg class="whatsapp-icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"></path></svg>व्हाट्सऐप से पंजीकरण करें</h2>
+                    <p>व्हाट्सऐप पर <strong lang="en">ROJGAR</strong> लिखकर <strong>9993335498</strong> पर भेजें।</p>
+                    <a class="button" href="https://wa.me/919993335498?text=ROJGAR" target="_blank" rel="noopener noreferrer">व्हाट्सऐप पर संदेश भेजें</a>
+                </section>
+            </div>
+        </section>
+
+        <section class="jobs shell" id="jobs" aria-labelledby="jobs-title">
+            <h2 id="jobs-title">भाग लेने वाली सभी कंपनियों, महोत्सव स्थल पर इंटरव्यू डेस्क, नौकरी के स्थान, वेतन और योग्यता की जानकारी</h2>
+            <p class="section-intro">नीचे दिए गए स्थान नौकरियों के कार्यस्थल हैं, महोत्सव का पता नहीं।</p>
+            <div class="job-grid">
+                <article class="job-card job-card--overseas job-card--featured">
+                    <p class="featured-label">रूस में विशेष अवसर</p>
+                    <div class="desk-label" role="group" aria-label="डेस्क 5 / Desk 5, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">5</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>रूस की प्रमुख कंपनियां <span lang="en">(Major companies of Russia)</span></h3>
+                    <p class="role">डिलीवरी बॉय <span lang="en">(Delivery Boy)</span></p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>रूस <span lang="en">(Russia)</span></dd></div>
+                        <div><dt>औसत संभावित मासिक कमाई</dt><dd>₹1,50,000&ndash;₹2,50,000</dd></div>
+                        <div>
+                            <dt>पात्रता और अन्य आवश्यकताएं</dt>
+                            <dd>
+                                <ul>
+                                    <li>आयु 20&ndash;40 वर्ष।</li>
+                                    <li>कम से कम 10वीं पास।</li>
+                                    <li>अंग्रेजी में निपुण होना आवश्यक है।</li>
+                                    <li>ई-स्कूटर चलाने के लिए तैयार हों।</li>
+                                </ul>
+                            </dd>
+                        </div>
+                    </dl>
+                    <p class="ra-note">RA: Outshine Global Services<br><span class="ln-number">LN: B-3240/UP/PART/1000+/5/11238/2025</span></p>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/tata-motors-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>टाटा मोटर्स <span lang="en">(Tata Motors)</span></h3>
+                    <p class="role">ट्रेनी (सीखें और कमाएं &ndash; मेकाट्रॉनिक्स में डिप्लोमा)</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>साणंद (गुजरात), रुद्रपुर / पंतनगर (उत्तराखंड)</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹14,670&ndash;₹17,170 प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;24.5 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd><ul><li>2 वर्ष का आईटीआई।</li><li>12वीं पास (किसी भी संकाय से)।</li><li>न्यूनतम अंक: महिला उम्मीदवारों के लिए 40% और पुरुष उम्मीदवारों के लिए 50%।</li></ul></dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>पीपीई।</li><li>सब्सिडी दरों पर कैंटीन और परिवहन।</li><li>प्रति वर्ष 3 यूनिफॉर्म सेट।</li><li>बीमा: GPA (₹7.5 लाख) और GMA (₹1 लाख)।</li><li>वर्कमेन कम्पन्सेशन।</li><li>प्रतिवर्ष 18 दिन की छुट्टी; हर वर्ष छुट्टियों का नकदीकरण।</li><li>फैक्ट्री अधिनियम के अनुसार ओवरटाइम भुगतान।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo company-logo--dark" src="../assets/tata-electronics-logo.svg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>टाटा इलेक्ट्रॉनिक्स लिमिटेड <span lang="en">(Tata Electronics Ltd)</span></h3>
+                    <p class="role">जूनियर टेक्नीशियन</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>होसुर, तमिलनाडु</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹19,128 प्रति माह सीटीसी</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;27 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd><ul><li>10वीं, 12वीं, आईटीआई या डिप्लोमा पास उम्मीदवार पात्र हैं।</li><li>लंबाई 4 फीट या उससे अधिक; वजन न्यूनतम 35 किग्रा और अधिकतम 70 किग्रा।</li></ul></dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>रोटेशनल शिफ्ट।</li><li>प्रतिदिन 9 घंटे ड्यूटी।</li><li>सप्ताह में 6 कार्यदिवस।</li><li>वेतन हर महीने के पहले सप्ताह में।</li><li>परिवहन और भोजन उपलब्ध।</li><li>आवास उपलब्ध (निःशुल्क या सशुल्क होने की जानकारी निर्दिष्ट नहीं)।</li><li>सेफ्टी शूज़ और यूनिफॉर्म उपलब्ध।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/airtel-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 3 / Desk 3, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">3</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>एयरटेल <span lang="en">(Airtel)</span></h3>
+                    <p class="role">एक्सस्ट्रीम फाइबर एग्जीक्यूटिव, एचडीओ इंस्टॉलेशन, कस्टमर रिलेशनशिप ऑफिसर एवं एसओएचओ</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>उत्तर प्रदेश</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹20,000 से ₹22,000 प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;35 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd>12वीं पास / आईटीआई / स्नातक।</dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/flipkart-logo.png" alt="" loading="lazy">
+                    <h3>फ्लिपकार्ट <span lang="en">(Flipkart)</span></h3>
+                    <p class="role">सीनियर असिस्टेंट</p>
+                    <dl><div><dt>कार्यस्थल</dt><dd>चेन्नई, कोयंबटूर (तमिलनाडु)</dd></div><div><dt>वेतन / सीटीसी</dt><dd>₹26,000 प्रति माह सीटीसी</dd></div></dl>
+                </article>
+                <article class="job-card job-card--overseas">
+                    <img class="company-logo" src="../assets/tech-crete-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 5 / Desk 5, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">5</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>टेक क्रीट <span lang="en">(Tech Crete)</span></h3>
+                    <p class="role">इरेक्टर, फिनिशिंग मेसन, जिप्सम कारपेंटर, फिनिशिंग कारपेंटर</p>
+                    <dl><div><dt>कार्यस्थल</dt><dd>दुबई, यूएई</dd></div><div><dt>वेतन / सीटीसी</dt><dd>इरेक्टर: 1,800&ndash;2,000 AED (लगभग ₹45,000&ndash;₹50,000) + ओवरटाइम<br>अन्य पद: 1,500 AED (लगभग ₹37,500) + ओवरटाइम</dd></div><div><dt>रिक्त पद</dt><dd>इरेक्टर: 20<br>फिनिशिंग मेसन: 10<br>जिप्सम कारपेंटर: 10<br>फिनिशिंग कारपेंटर: 10</dd></div><div><dt>सुविधाएं</dt><dd>निःशुल्क आवास, परिवहन और चिकित्सा बीमा</dd></div><div><dt>आयु सीमा</dt><dd>18&ndash;45 वर्ष</dd></div><div><dt>पात्रता</dt><dd>बिना पढ़े-लिखे, 10वीं से कम, 10वीं, 12वीं, ITI, Diploma, Graduation, Post Graduation, BE या B.Tech।</dd></div></dl>
+
+                    <p class="ra-note">RA: Outshine Global Services<br><span class="ln-number">LN: B-3240/UP/PART/1000+/5/11238/2025</span></p>
+                </article>
+                <article class="job-card job-card--overseas">
+                    <div class="desk-label" role="group" aria-label="डेस्क 5 / Desk 5, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">5</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>रीम <span lang="en">(Reem)</span></h3>
+                    <p class="role">असिस्टेंट फिटर, हेल्पर</p>
+                    <dl><div><dt>कार्यस्थल</dt><dd>दुबई, यूएई</dd></div><div><dt>वेतन / सीटीसी</dt><dd>900 + 200 = 1,100 AED (लगभग ₹27,500)</dd></div><div><dt>रिक्त पद</dt><dd>असिस्टेंट फिटर: 200<br>हेल्पर: 200</dd></div><div><dt>सुविधाएं</dt><dd>निःशुल्क आवास, परिवहन और चिकित्सा बीमा</dd></div><div><dt>आयु सीमा</dt><dd>18&ndash;45 वर्ष</dd></div><div><dt>पात्रता</dt><dd>बिना पढ़े-लिखे, 10वीं से कम, 10वीं, 12वीं, ITI, Diploma, Graduation, Post Graduation, BE या B.Tech।</dd></div></dl>
+
+                    <p class="ra-note">RA: Outshine Global Services<br><span class="ln-number">LN: B-3240/UP/PART/1000+/5/11238/2025</span></p>
+                </article>
+                <article class="job-card job-card--overseas">
+                    <div class="desk-label" role="group" aria-label="डेस्क 5 / Desk 5, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">5</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>एनबीएचएच - सिविल <span lang="en">(NBHH - Civil)</span></h3>
+                    <p class="role">मेसन और फिनिशिंग, कारपेंट्री और शटरिंग, स्टील और फैब्रिकेशन, सिविल फिनिशिंग, रोड और इंफ्रास्ट्रक्चर, कंक्रीट और कंस्ट्रक्शन, हेवी इक्विपमेंट ऑपरेटर, सुपरवाइजरी और टेक्निकल, हेल्पर और जनरल वर्कर</p>
+                    <dl><div><dt>कार्यस्थल</dt><dd>अबू धाबी, यूएई</dd></div><div><dt>वेतन / सीटीसी</dt><dd>1,200&ndash;1,500 AED (लगभग ₹30,000&ndash;₹37,500)</dd></div><div><dt>रिक्त पद</dt><dd>ऊपर सूचीबद्ध प्रत्येक पद के लिए: 100</dd></div><div><dt>सुविधाएं</dt><dd>निःशुल्क आवास, परिवहन और चिकित्सा बीमा</dd></div><div><dt>आयु सीमा</dt><dd>18&ndash;45 वर्ष</dd></div><div><dt>पात्रता</dt><dd>बिना पढ़े-लिखे, 10वीं से कम, 10वीं, 12वीं, ITI, Diploma, Graduation, Post Graduation, BE या B.Tech।</dd></div></dl>
+
+                    <p class="ra-note">RA: Outshine Global Services<br><span class="ln-number">LN: B-3240/UP/PART/1000+/5/11238/2025</span></p>
+                </article>
+                <article class="job-card job-card--overseas">
+                    <div class="desk-label" role="group" aria-label="डेस्क 5 / Desk 5, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">5</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>एन्विकॉन - एमईपी <span lang="en">(Envicon - MEP)</span></h3>
+                    <p class="role">इलेक्ट्रीशियन, एसी टेक्नीशियन, प्लंबर, हेल्पर</p>
+                    <dl><div><dt>कार्यस्थल</dt><dd>यूएई</dd></div><div><dt>वेतन / सीटीसी</dt><dd>1,400 AED (लगभग ₹35,000) + ओवरटाइम</dd></div><div><dt>रिक्त पद</dt><dd>इलेक्ट्रीशियन: 300<br>एसी टेक्नीशियन: 300<br>प्लंबर: 300<br>हेल्पर: 400</dd></div><div><dt>सुविधाएं</dt><dd>निःशुल्क आवास, परिवहन और चिकित्सा बीमा</dd></div><div><dt>आयु सीमा</dt><dd>18&ndash;45 वर्ष</dd></div><div><dt>पात्रता</dt><dd>बिना पढ़े-लिखे, 10वीं से कम, 10वीं, 12वीं, ITI, Diploma, Graduation, Post Graduation, BE या B.Tech।</dd></div></dl>
+
+                    <p class="ra-note">RA: Outshine Global Services<br><span class="ln-number">LN: B-3240/UP/PART/1000+/5/11238/2025</span></p>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/bhagwati-products-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 2 / Desk 2, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">2</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>भगवती प्रोडक्ट्स लिमिटेड <span lang="en">(Bhagwati Products Limited)</span></h3>
+                    <p class="role">हेल्पर, टेक हेल्पर, प्रोडक्शन एग्जीक्यूटिव</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>अलवर, राजस्थान</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹19,500&ndash;₹22,500 ग्रॉस प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;40 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd>10वीं / 12वीं, सभी ट्रेड में आईटीआई, डिप्लोमा / स्नातक या B.Tech।</dd></div>
+                        <div><dt>शिफ्ट एवं वेतन विवरण</dt><dd><ul><li>12 घंटे की शिफ्ट: दिन की शिफ्ट सुबह 8:00 से रात 8:00 बजे तक; रात की शिफ्ट रात 8:00 से सुबह 8:00 बजे तक।</li><li>10वीं / 12वीं: दिन ₹19,500 / रात ₹20,500 ग्रॉस।</li><li>आईटीआई: दिन ₹20,000 / रात ₹21,000 ग्रॉस।</li><li>डिप्लोमा / स्नातक: दिन ₹20,500 / रात ₹21,500 ग्रॉस।</li><li>B.Tech: दिन ₹21,500 / रात ₹22,500 ग्रॉस।</li></ul></dd></div>
+                        <div><dt>अतिरिक्त जानकारी एवं सुविधाएं</dt><dd><ul><li>रात की शिफ्ट के लिए ₹100 प्रति रात अतिरिक्त भत्ता।</li><li>कैंटीन: ₹19 प्रति भोजन।</li><li>परिवहन लेने पर ₹500 प्रति माह।</li><li>मोबाइल, लैपटॉप और चिपसेट निर्माण में सहयोग का कार्य।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/funzoo-logo.jpeg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 2 / Desk 2, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">2</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>फन ज़ू <span lang="en">(Fun Zoo)</span></h3>
+                    <p class="role">टॉय टेलर</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>नोएडा, उत्तर प्रदेश</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹25,000 सीटीसी</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>निर्दिष्ट नहीं</dd></div>
+                        <div><dt>अतिरिक्त वेतन जानकारी</dt><dd>Semi-skilled: ₹15,059; skilled: ₹16,868; 4 घंटे ओवरटाइम का भुगतान ₹81 प्रति घंटा।</dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/whirlpool-logo.svg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>व्हर्लपूल ऑफ इंडिया लिमिटेड <span lang="en">(Whirlpool of India Limited)</span></h3>
+                    <p class="role">ट्रेनी &ndash; उत्पादन / गुणवत्ता नियंत्रण</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>पुणे, महाराष्ट्र</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹14,142&ndash;₹19,500 प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;28 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd><ul><li>10वीं, 12वीं, सभी तकनीकी ट्रेड में आईटीआई, डिप्लोमा या इलेक्ट्रिकल, ENTC अथवा मैकेनिकल में BE।</li><li>न्यूनतम 40% अंक।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/zf-rane-logo.jpeg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>जेडएफ राणे ऑटोमोटिव इंडिया प्राइवेट लिमिटेड <span lang="en">(ZF Rane Automotive India Pvt. Ltd.)</span></h3>
+                    <p class="role">अप्रेंटिस</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>रुद्रपुर, उत्तराखंड</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹14,795&ndash;₹16,613 प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>निर्दिष्ट नहीं</dd></div>
+                        <div><dt>पात्रता</dt><dd>12वीं पास / आईटीआई पास / डिप्लोमा पास।</dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>₹500 उपस्थिति बोनस।</li><li>8 घंटे ड्यूटी।</li><li>ओवरटाइम उपलब्ध; भुगतान कंपनी के नियमों के अनुसार।</li><li>कैंटीन सुविधा: ₹18 प्रतिदिन।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/iron-mountain-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>आयरन माउंटेन <span lang="en">(Iron Mountain)</span></h3>
+                    <p class="role">डेटा एंट्री ऑपरेटर</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>लखनऊ एवं उन्नाव (सोहरामऊ), उत्तर प्रदेश</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹10,290 प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;30 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd><ul><li>10वीं या 12वीं पास; स्नातक की पढ़ाई कर रहे उम्मीदवार भी आवेदन कर सकते हैं।</li><li>अंग्रेज़ी या हिंदी में न्यूनतम 20 शब्द प्रति मिनट टाइपिंग गति।</li></ul></dd></div>
+                        <div><dt>कार्य समय</dt><dd>सुबह 7:00 से दोपहर 2:00 बजे तक, या दोपहर 2:00 से रात 9:00 बजे तक।</dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/ics-foods-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>आईसीएस फूड्स प्राइवेट लिमिटेड <span lang="en">(ICS Foods Pvt. Ltd.)</span></h3>
+                    <p class="role">स्टीवर्ड</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>पुणे (महाराष्ट्र), साणंद (गुजरात)</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹14,300&ndash;₹16,000 प्रति माह</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;55 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd>10वीं / 12वीं पास।</dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>निःशुल्क आवास।</li><li>दिन में तीन बार निःशुल्क भोजन।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/dixon-logo.png" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>डिक्सन इलेक्ट्रो अप्लायंसेज कंपनी <span lang="en">(Dixon Electro Appliances Company)</span></h3>
+                    <p class="role">अप्रेंटिसशिप ट्रेनी (एनएपीएस) &ndash; उत्पादन / एसएमटी</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>नोएडा, उत्तर प्रदेश</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹14,884&ndash;₹18,106 प्रति माह (मूल वेतन + उपस्थिति बोनस)</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>निर्दिष्ट नहीं</dd></div>
+                        <div><dt>पात्रता</dt><dd>10वीं / 12वीं / आईटीआई / डिप्लोमा।</dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>₹1,000 उपस्थिति भत्ता।</li><li>प्रति रात ₹50 नाइट अलाउंस।</li><li>दोगुना ओवरटाइम भुगतान।</li><li>निःशुल्क कैंटीन।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/ather-energy-logo.svg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 1 / Desk 1, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">1</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>एथर एनर्जी <span lang="en">(Ather Energy)</span></h3>
+                    <p class="role">असेंबली ऑपरेटर</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>होसुर, तमिलनाडु</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹22,195&ndash;₹28,958 प्रति माह सीटीसी</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18&ndash;27 वर्ष</dd></div>
+                        <div><dt>पात्रता</dt><dd>10वीं, 12वीं, स्नातक, आईटीआई और डिप्लोमा।</dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>रोटेशनल शिफ्ट।</li><li>8 घंटे ड्यूटी; सप्ताह में 6 कार्यदिवस और 1 साप्ताहिक अवकाश।</li><li>परिवहन और भोजन उपलब्ध।</li><li>साझा कमरे के लिए सशुल्क आवास: ₹2,500 + ₹1,000 अग्रिम प्रति माह।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card">
+                    <img class="company-logo" src="../assets/solanax-logo.jpeg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 4 / Desk 4, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">4</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>सोलानैक्स एंटरप्राइज <span lang="en">(Solanax Enterprise)</span></h3>
+                    <p class="role">सोलर साइट इंजीनियर / सोलर इंस्टॉलेशन टेक्नीशियन</p>
+                    <dl>
+                        <div><dt>कार्यस्थल</dt><dd>लखनऊ, उत्तर प्रदेश</dd></div>
+                        <div><dt>वेतन / सीटीसी</dt><dd>₹15,000&ndash;₹20,000</dd></div>
+                        <div><dt>आयु सीमा</dt><dd>18 वर्ष या उससे अधिक।</dd></div>
+                        <div><dt>लाभ एवं सुविधाएं</dt><dd><ul><li>यात्रा भत्ता।</li><li>प्रदर्शन-आधारित प्रोत्साहन।</li></ul></dd></div>
+                    </dl>
+                </article>
+                <article class="job-card job-card--overseas">
+                    <img class="company-logo company-logo--dark" src="../assets/tristar-logo.svg" alt="" loading="lazy">
+                    <div class="desk-label" role="group" aria-label="डेस्क 5 / Desk 5, नियोक्ता डेस्क / Employer Desk">
+                        <div class="desk-label-top"><span class="desk-label-title"><span lang="hi">डेस्क</span> (<span lang="en">Desk</span>)</span><span class="desk-number">5</span></div>
+                        <div class="desk-employer">
+                            <svg class="desk-employer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"></path></svg>
+                            <span class="desk-employer-divider" aria-hidden="true"></span>
+                            <span class="desk-employer-text"><span class="desk-employer-hi" lang="hi">नियोक्ता डेस्क</span><span class="desk-employer-en" lang="en">Employer Desk</span></span>
+                        </div>
+                    </div>
+                    <h3>ट्राइस्टार इंजीनियरिंग एंड कंस्ट्रक्शन <span lang="en">(Tristar Engineering &amp; Construction)</span></h3>
+                    <p class="role">स्टील फिक्सर, कारपेंटर, मेसन, हेल्पर</p>
+                    <dl><div><dt>कार्यस्थल</dt><dd>दुबई, यूएई</dd></div><div><dt>वेतन / सीटीसी</dt><dd>स्टील फिक्सर, कारपेंटर और मेसन: 1,140 AED (लगभग ₹28,500)<br>हेल्पर: 1,017 AED (लगभग ₹25,425)</dd></div><div><dt>रिक्त पद</dt><dd>स्टील फिक्सर: 250<br>कारपेंटर: 250<br>मेसन: 250<br>हेल्पर: 250</dd></div><div><dt>सुविधाएं</dt><dd>निःशुल्क आवास, परिवहन, भोजन और चिकित्सा बीमा</dd></div><div><dt>आयु सीमा</dt><dd>18&ndash;45 वर्ष</dd></div><div><dt>पात्रता</dt><dd>बिना पढ़े-लिखे, 10वीं से कम, 10वीं, 12वीं, ITI, Diploma, Graduation, Post Graduation, BE या B.Tech।</dd></div></dl>
+
+                    <p class="ra-note">RA: Outshine Global Services<br><span class="ln-number">LN: B-3240/UP/PART/1000+/5/11238/2025</span></p>
+                </article>
+            </div>
+            <section class="fee-notice" aria-label="विदेशी रोजगार भर्ती शुल्क की महत्वपूर्ण सूचना">
+                <p>विदेश में नौकरी के लिए कुछ पदों पर भर्ती शुल्क लागू हो सकता है। यदि कोई शुल्क लागू होता है, तो संबंधित भर्ती एजेंसी उम्मीदवार से सीधे शुल्क लेगी। यह शुल्क भारत सरकार के विदेश मंत्रालय (MEA) के निर्धारित नियमों एवं सीमा के अनुसार होगा।</p>
+                <p><strong>महत्वपूर्ण सूचना:</strong> भारत रोजगार सेवा उम्मीदवारों से किसी भी प्रकार का शुल्क नहीं लेती है।</p>
+            </section>
+        </section>
     </main>
+
+    <main class="closed-page shell">
+        <h1>रोजगार महोत्सव का पृष्ठ बंद है</h1>
+        <p>16 दिसंबर 2026 के रोजगार महोत्सव का यह पृष्ठ अब उपलब्ध नहीं है।</p>
+        <p><a href="../index-hi.html">भारत रोजगार सेवा पर जाएं</a> या <a href="https://wa.me/919993335498" target="_blank" rel="noopener noreferrer">व्हाट्सऐप पर संपर्क करें</a>।</p>
+    </main>
+    <footer><div class="shell">
+        <p>&copy; 2026 भारत रोजगार सेवा</p>
+        <script src="https://cdn.provesrc.com/counter.js" data-c="eyJzIjoibGVkIiwibSI6InRvdGFsIiwiZCI6NiwieiI6MSwicSI6MywiZiI6IjAwZmY0MSIsImIiOiIwMDAwMDAiLCJyIjozMCwibCI6InZpc2l0b3JzIiwiayI6IjljODU4MWRjOGNlNmRmYTgifQ=="></script>
+    </div></footer>
 </body>
 </html>
