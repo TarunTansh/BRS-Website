@@ -1858,6 +1858,107 @@ body {
     margin: 0 auto;
 }
 
+.press-coverage {
+    margin-bottom: 60px;
+}
+
+.press-coverage-subheading {
+    margin: 0 0 18px;
+    color: var(--text-primary);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.press-coverage-social {
+    margin-top: 40px;
+}
+
+.media-section-header {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.media-section-header h2 {
+    color: var(--text-primary);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.press-coverage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.press-coverage-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 22px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.press-coverage-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.press-coverage-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 12px;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.press-coverage-source {
+    color: var(--secondary-color);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.press-coverage-card h3 {
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+.press-coverage-card h3 a {
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.press-coverage-card h3 a:hover,
+.press-coverage-card h3 a:focus-visible {
+    color: var(--secondary-color);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.press-coverage-action {
+    align-self: flex-start;
+    color: var(--secondary-color);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.press-coverage-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+
+.press-coverage-action:hover,
+.press-coverage-action:focus-visible {
+    color: var(--primary-dark);
+}
+
 .media-gallery {
     column-count: 4;
     column-gap: 20px;
@@ -1977,6 +2078,10 @@ body {
         font-size: 16px;
     }
 
+    .press-coverage-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .media-gallery {
         column-count: 2;
         column-gap: 16px;
@@ -1987,6 +2092,18 @@ body {
 @media (max-width: 480px) {
     .media-header h1 {
         font-size: 28px;
+    }
+
+    .media-section-header h2 {
+        font-size: 25px;
+    }
+
+    .press-coverage-subheading {
+        font-size: 19px;
+    }
+
+    .press-coverage-grid {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .media-gallery {
