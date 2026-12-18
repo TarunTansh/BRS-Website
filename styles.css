@@ -408,6 +408,39 @@ body {
     background: #061525;
 }
 
+.presence-reach-stat {
+    width: min(880px, calc(100vw - 48px));
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px 24px;
+    padding: 22px 28px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 16px;
+    background: linear-gradient(135deg, #073b83, #0a5eb9);
+    box-shadow: var(--shadow-md);
+    color: #ffffff;
+    text-align: center;
+}
+
+.presence-reach-stat strong {
+    color: #ffdf3d;
+    font-size: clamp(2.5rem, 6vw, 3.75rem);
+    font-weight: 900;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.presence-reach-stat p {
+    max-width: 34ch;
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
 .phone-screen {
     background: #fff;
     border-radius: 32px;
