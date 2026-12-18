@@ -426,10 +426,13 @@ body {
 }
 
 .presence-reach-stat strong {
+    display: inline-block;
     color: #ffdf3d;
-    font-size: clamp(2.5rem, 6vw, 3.75rem);
+    margin-inline: 0.1em;
+    font-size: clamp(2.25rem, 5vw, 3rem);
     font-weight: 900;
     line-height: 1;
+    vertical-align: middle;
     white-space: nowrap;
 }
 
@@ -438,7 +441,7 @@ body {
     margin: 0;
     font-size: 1.15rem;
     font-weight: 700;
-    line-height: 1.4;
+    line-height: 1.6;
 }
 
 .phone-screen {
