@@ -840,6 +840,16 @@ body {
     letter-spacing: 0.5px;
 }
 
+.mahotsav-guide-link {
+    margin: 20px 0 0;
+}
+
+.mahotsav-guide-link a {
+    color: #fff;
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
+
 .events-list {
     display: flex;
     justify-content: center;
