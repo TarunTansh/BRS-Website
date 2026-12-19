@@ -1998,6 +1998,77 @@ body {
     font-size: 14px;
 }
 
+.guide-format-section {
+    margin: 40px 0 48px;
+    padding: 28px;
+    border: 1px solid #dce8e7;
+    border-radius: 20px;
+    background: linear-gradient(140deg, #f7fbff 0%, #f2faf7 100%);
+    box-shadow: 0 12px 32px rgba(27, 58, 68, 0.08);
+}
+
+.guide-article .guide-format-section h2 {
+    margin: 0 0 12px;
+    font-size: 25px;
+}
+
+.guide-format-intro {
+    color: var(--text-secondary);
+}
+
+.guide-format-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 22px 0;
+}
+
+.guide-format-card {
+    padding: 22px;
+    border: 1px solid #e0e9ed;
+    border-top: 4px solid var(--secondary-color);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(27, 58, 68, 0.06);
+}
+
+.guide-format-card:nth-child(2) {
+    border-top-color: var(--primary-color);
+}
+
+.guide-format-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #edf5f4;
+    color: var(--secondary-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.guide-format-card h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.guide-format-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.guide-format-note {
+    margin: 0;
+    padding: 14px 18px;
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 8px;
+    background: #fff;
+    font-size: 15px;
+}
+
 .guide-article h2 {
     margin: 36px 0 12px;
     color: var(--text-primary);
@@ -2064,6 +2135,19 @@ body {
 
     .guide-article h2 {
         font-size: 23px;
+    }
+
+    .guide-format-section {
+        padding: 22px 18px;
+    }
+
+    .guide-format-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .guide-format-card {
+        padding: 18px;
     }
 }
 
