@@ -2093,6 +2093,42 @@ body {
     padding-left: 4px;
 }
 
+.guide-five-p-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 0;
+    list-style: none;
+    counter-reset: five-p;
+}
+
+.guide-article .guide-five-p-grid li {
+    position: relative;
+    margin: 0;
+    padding: 20px 20px 20px 62px;
+    border: 1px solid #e0e9ed;
+    border-top: 3px solid var(--secondary-color);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(27, 58, 68, 0.06);
+    counter-increment: five-p;
+}
+
+.guide-five-p-grid li::before {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 50%;
+    background: #edf5f4;
+    color: var(--secondary-color);
+    content: counter(five-p);
+    font-weight: 800;
+}
+
 .guide-callout {
     margin: 28px 0;
     padding: 22px 24px;
@@ -2148,6 +2184,11 @@ body {
 
     .guide-format-card {
         padding: 18px;
+    }
+
+    .guide-five-p-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
     }
 }
 
