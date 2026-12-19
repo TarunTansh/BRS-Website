@@ -1879,6 +1879,194 @@ body {
     }
 }
 
+/* Career guides */
+.guide-hero {
+    padding: 64px 0;
+    background: linear-gradient(135deg, #f3fbf7 0%, #eef8f7 100%);
+}
+
+.guide-hero-content {
+    max-width: 840px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.guide-eyebrow {
+    margin-bottom: 12px;
+    color: var(--secondary-color);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.guide-hero h1,
+.guide-article h1 {
+    margin-bottom: 16px;
+    color: var(--text-primary);
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.guide-hero-content > p:last-child {
+    margin: 0 auto;
+    color: var(--text-secondary);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.guide-main {
+    padding: 36px 0 72px;
+}
+
+.guide-breadcrumbs {
+    margin-bottom: 28px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.guide-breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+.guide-breadcrumbs li + li::before {
+    content: "/";
+    margin-right: 8px;
+    color: #9aa0a6;
+}
+
+.guide-breadcrumbs a,
+.guide-related a,
+.guide-sources a {
+    color: var(--secondary-color);
+    text-underline-offset: 3px;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.guide-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 28px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background: var(--bg-white);
+    box-shadow: var(--shadow-sm);
+}
+
+.guide-card h2 {
+    font-size: 22px;
+    line-height: 1.35;
+}
+
+.guide-card p {
+    color: var(--text-secondary);
+}
+
+.guide-card a {
+    margin-top: auto;
+    color: var(--secondary-color);
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
+
+.guide-article {
+    max-width: 820px;
+    margin: 0 auto;
+    color: #30343b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.guide-article-header {
+    margin-bottom: 32px;
+}
+
+.guide-article-header .guide-byline {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.guide-article h2 {
+    margin: 36px 0 12px;
+    color: var(--text-primary);
+    font-size: 26px;
+    line-height: 1.35;
+}
+
+.guide-article h3 {
+    margin: 24px 0 8px;
+    color: var(--text-primary);
+    font-size: 20px;
+}
+
+.guide-article p,
+.guide-article ul,
+.guide-article ol {
+    margin-bottom: 16px;
+}
+
+.guide-article li {
+    margin: 0 0 10px 24px;
+    padding-left: 4px;
+}
+
+.guide-callout {
+    margin: 28px 0;
+    padding: 22px 24px;
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 8px;
+    background: #f2f8f7;
+}
+
+.guide-callout p:last-child {
+    margin-bottom: 0;
+}
+
+.guide-related {
+    margin-top: 44px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-color);
+}
+
+.guide-related ul {
+    margin-top: 12px;
+}
+
+.guide-sources {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .guide-hero {
+        padding: 48px 0;
+    }
+
+    .guide-main {
+        padding: 28px 0 52px;
+    }
+
+    .guide-article {
+        font-size: 16px;
+    }
+
+    .guide-article h2 {
+        font-size: 23px;
+    }
+}
+
 /* Media Coverage Section */
 .media-coverage-section {
     padding: 60px 0;
