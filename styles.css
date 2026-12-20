@@ -235,6 +235,32 @@ body {
     margin-bottom: 24px;
 }
 
+.international-expansion-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 100%;
+    margin: 0 0 24px;
+    padding: 14px 20px;
+    border: 1px solid #128253;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #075e43, #16804f);
+    box-shadow: 0 10px 24px rgba(7, 94, 67, 0.22);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.international-expansion-icon {
+    font-size: 24px;
+    line-height: 1;
+}
+
+.international-expansion-badge strong {
+    font-weight: 800;
+}
+
 /* Hero brand logo (large, centered above title) */
 .hero-brand-logo {
     display: block;
