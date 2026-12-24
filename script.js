@@ -41,43 +41,108 @@ document.addEventListener('DOMContentLoaded', function() {
         return;
     }
 
+    const translations = {
+        en: { preview: 'Media image preview', close: 'Close image preview', previous: 'Previous', next: 'Next', count: (index, total) => `Photo ${index} of ${total}` },
+        hi: { preview: 'मीडिया छवि पूर्वावलोकन', close: 'छवि पूर्वावलोकन बंद करें', previous: 'पिछला', next: 'अगला', count: (index, total) => `फोटो ${index} / ${total}` },
+        id: { preview: 'Pratinjau gambar media', close: 'Tutup pratinjau gambar', previous: 'Sebelumnya', next: 'Berikutnya', count: (index, total) => `Foto ${index} dari ${total}` }
+    };
+    const labels = translations[document.documentElement.lang] || translations.en;
+    const galleryImages = mediaGallery ? Array.from(mediaGallery.querySelectorAll('.media-image')) : [];
     const lightbox = document.createElement('div');
     lightbox.className = 'media-lightbox';
     lightbox.hidden = true;
     lightbox.setAttribute('role', 'dialog');
     lightbox.setAttribute('aria-modal', 'true');
-    lightbox.setAttribute('aria-label', 'Media image preview');
-    lightbox.innerHTML = '<button class="media-lightbox-close" type="button" aria-label="Close image preview">&times;</button><img class="media-lightbox-image" alt="">';
+    lightbox.setAttribute('aria-label', labels.preview);
+    lightbox.innerHTML = '<button class="media-lightbox-close" type="button">&times;</button><img class="media-lightbox-image" alt=""><div class="media-lightbox-navigation"><button class="media-lightbox-previous" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14 6-6 6 6 6"/></svg><span></span></button><span class="media-lightbox-counter" role="status" aria-live="polite" aria-atomic="true"></span><button class="media-lightbox-next" type="button"><span></span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m10 6 6 6-6 6"/></svg></button></div>';
     document.body.appendChild(lightbox);
 
     const lightboxImage = lightbox.querySelector('.media-lightbox-image');
     const closeButton = lightbox.querySelector('.media-lightbox-close');
+    const navigation = lightbox.querySelector('.media-lightbox-navigation');
+    const previousButton = lightbox.querySelector('.media-lightbox-previous');
+    const nextButton = lightbox.querySelector('.media-lightbox-next');
+    const counter = lightbox.querySelector('.media-lightbox-counter');
+    closeButton.setAttribute('aria-label', labels.close);
+    previousButton.setAttribute('aria-label', labels.previous);
+    nextButton.setAttribute('aria-label', labels.next);
+    previousButton.querySelector('span').textContent = labels.previous;
+    nextButton.querySelector('span').textContent = labels.next;
+    let currentIndex = -1;
     let previouslyFocusedElement = null;
+    let previousOverflow = '';
+    let touchStart = null;
+    const showImage = function(image) {
+        lightboxImage.src = image.currentSrc || image.src;
+        lightboxImage.alt = image.alt;
+        counter.textContent = currentIndex >= 0 ? `${currentIndex + 1} / ${galleryImages.length}` : '';
+        counter.setAttribute('aria-label', currentIndex >= 0 ? labels.count(currentIndex + 1, galleryImages.length) : '');
+    };
+    const changeImage = function(direction) {
+        if (currentIndex < 0 || galleryImages.length < 2) {
+            return;
+        }
+        currentIndex = (currentIndex + direction + galleryImages.length) % galleryImages.length;
+        showImage(galleryImages[currentIndex]);
+    };
     const closeLightbox = function() {
         lightbox.hidden = true;
-        document.body.style.overflow = '';
+        document.body.style.overflow = previousOverflow;
+        touchStart = null;
         if (previouslyFocusedElement) {
             previouslyFocusedElement.focus();
             previouslyFocusedElement = null;
         }
     };
 
+    closeButton.addEventListener('click', closeLightbox);
+    previousButton.addEventListener('click', function() { changeImage(-1); });
+    nextButton.addEventListener('click', function() { changeImage(1); });
     lightbox.addEventListener('click', function(event) {
-        if (event.target === lightbox || event.target.classList.contains('media-lightbox-close')) {
+        if (event.target === lightbox) {
             closeLightbox();
         }
     });
 
     document.addEventListener('keydown', function(event) {
-        if (event.key === 'Escape' && !lightbox.hidden) {
+        if (lightbox.hidden) {
+            return;
+        }
+        if (event.key === 'Escape') {
             closeLightbox();
+        } else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+            event.preventDefault();
+            changeImage(event.key === 'ArrowLeft' ? -1 : 1);
+        } else if (event.key === 'Tab') {
+            const buttons = navigation.hidden ? [closeButton] : [closeButton, previousButton, nextButton];
+            const index = buttons.indexOf(document.activeElement);
+            event.preventDefault();
+            buttons[(index + (event.shiftKey ? -1 : 1) + buttons.length) % buttons.length].focus();
         }
     });
 
+    lightbox.addEventListener('touchstart', function(event) {
+        touchStart = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null;
+    }, { passive: true });
+    lightbox.addEventListener('touchend', function(event) {
+        if (touchStart && event.changedTouches.length === 1) {
+            const deltaX = event.changedTouches[0].clientX - touchStart.x;
+            const deltaY = event.changedTouches[0].clientY - touchStart.y;
+            if (Math.abs(deltaX) >= 50 && Math.abs(deltaX) > Math.abs(deltaY)) {
+                changeImage(deltaX < 0 ? 1 : -1);
+            }
+        }
+        touchStart = null;
+    }, { passive: true });
+    lightbox.addEventListener('touchcancel', function() { touchStart = null; });
+
     const openLightbox = function(image) {
         previouslyFocusedElement = document.activeElement;
-        lightboxImage.src = image.currentSrc || image.src;
-        lightboxImage.alt = image.alt;
+        previousOverflow = document.body.style.overflow;
+        currentIndex = galleryImages.indexOf(image);
+        navigation.hidden = currentIndex < 0 || galleryImages.length < 2;
+        lightbox.classList.toggle('has-navigation', !navigation.hidden);
+        showImage(image);
         lightbox.hidden = false;
         document.body.style.overflow = 'hidden';
         closeButton.focus();
