@@ -1,3 +1,66 @@
+document.addEventListener('DOMContentLoaded', function() {
+    const header = document.querySelector('.header');
+    const navigation = header && header.querySelector('.nav-links');
+    if (!navigation) {
+        return;
+    }
+
+    const translations = {
+        en: { open: 'Open navigation menu', close: 'Close navigation menu', navigation: 'Main navigation' },
+        hi: { open: 'नेविगेशन मेन्यू खोलें', close: 'नेविगेशन मेन्यू बंद करें', navigation: 'मुख्य नेविगेशन' },
+        id: { open: 'Buka menu navigasi', close: 'Tutup menu navigasi', navigation: 'Navigasi utama' }
+    };
+    const labels = translations[document.documentElement.lang] || translations.en;
+    const mobile = window.matchMedia('(max-width: 768px)');
+    const toggle = document.createElement('button');
+    toggle.className = 'nav-toggle';
+    toggle.type = 'button';
+    toggle.innerHTML = '<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>';
+    navigation.id = navigation.id || 'main-navigation';
+    if (!navigation.hasAttribute('aria-label')) {
+        navigation.setAttribute('aria-label', labels.navigation);
+    }
+    toggle.setAttribute('aria-controls', navigation.id);
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', labels.open);
+    navigation.before(toggle);
+    navigation.parentElement.classList.add('mobile-navigation');
+
+    const setOpen = function(open) {
+        navigation.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? labels.close : labels.open);
+    };
+    toggle.addEventListener('click', function() {
+        setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    navigation.addEventListener('click', function(event) {
+        if (mobile.matches && event.target.closest('a')) {
+            setOpen(false);
+            toggle.focus();
+        }
+    });
+    document.addEventListener('click', function(event) {
+        if (mobile.matches && !header.contains(event.target)) {
+            setOpen(false);
+        }
+    });
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            setOpen(false);
+            toggle.focus();
+        }
+    });
+    mobile.addEventListener('change', function() {
+        setOpen(false);
+        if (!mobile.matches && document.activeElement === toggle) {
+            navigation.querySelector('a').focus();
+        } else if (mobile.matches && navigation.contains(document.activeElement)) {
+            toggle.focus();
+        }
+    });
+});
+
 // Tab switching functionality for "How it works" section
 document.addEventListener('DOMContentLoaded', function() {
     const tabButtons = document.querySelectorAll('.tab-btn');
