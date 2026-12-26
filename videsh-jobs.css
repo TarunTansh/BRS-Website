@@ -62,6 +62,21 @@
     text-align: left;
 }
 
+.vj-contact-number a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #176749;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.vj-contact-number a:focus-visible {
+    outline: 2px solid #176749;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
 .vj-jobs {
     margin-top: 28px;
 }

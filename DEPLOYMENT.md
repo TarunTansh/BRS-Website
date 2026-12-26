@@ -6,9 +6,10 @@ After deploying, share `https://bharatrojgarsewa.com/videsh-jobs.html` with
 candidates. This Hindi-only information page lists 15 roles from the supplied
 job cards. Each card includes its employer, location, salary, working
 hours, food, accommodation, visa, airfare, transportation, medical insurance,
-and overtime. Yusuf's plain-text
-candidate contact appears once at the top, below the page title, not in each
-card. Opening counts, processing time, passport-category details, lengthy
+and overtime. Yusuf's candidate contact appears once at the top, below the page
+title, not in each card. His phone number is a tap-to-call `tel:` link; there
+are no WhatsApp or external website links.
+Opening counts, processing time, passport-category details, lengthy
 disclaimers, and exchange-rate explanations are intentionally omitted.
 It has no application buttons, navigation links, introductory summary, or
 common compilation-date banner.
