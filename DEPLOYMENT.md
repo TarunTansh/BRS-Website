@@ -12,6 +12,12 @@ are no WhatsApp or external website links.
 The top contact panel also states the owner's policy that Bharat Rojgar Sewa
 does not charge candidates any fees. This statement concerns Bharat Rojgar
 Sewa's charges, not unspecified third-party costs.
+Search and social metadata use a consistent, country-neutral Hindi title and
+description covering overseas jobs, salary/INR information, benefits, and BRS's no-fee
+policy. Canonical, Open Graph, and Twitter URLs point to this page's public
+URL. Share previews use the existing 1200 × 630 PNG brand image with Hindi
+alternative text. Keep country names out of metadata; update it when the page's content
+change; it does not promise confirmed vacancies or guaranteed placement.
 Opening counts, processing time, passport-category details, lengthy
 disclaimers, and exchange-rate explanations are intentionally omitted.
 It has no application buttons, navigation links, introductory summary, or
