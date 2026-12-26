@@ -9,6 +9,9 @@ hours, food, accommodation, visa, airfare, transportation, medical insurance,
 and overtime. Yusuf's candidate contact appears once at the top, below the page
 title, not in each card. His phone number is a tap-to-call `tel:` link; there
 are no WhatsApp or external website links.
+The top contact panel also states the owner's policy that Bharat Rojgar Sewa
+does not charge candidates any fees. This statement concerns Bharat Rojgar
+Sewa's charges, not unspecified third-party costs.
 Opening counts, processing time, passport-category details, lengthy
 disclaimers, and exchange-rate explanations are intentionally omitted.
 It has no application buttons, navigation links, introductory summary, or

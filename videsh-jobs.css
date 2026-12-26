@@ -77,6 +77,12 @@
     border-radius: 4px;
 }
 
+.vj-fee-note {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #c5ddce;
+}
+
 .vj-jobs {
     margin-top: 28px;
 }
