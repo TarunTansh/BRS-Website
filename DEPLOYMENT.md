@@ -1,5 +1,50 @@
 # 🚀 Deployment Guide - FREE with GitHub Pages
 
+## Candidate overseas-jobs page
+
+After deploying, share `https://bharatrojgarsewa.com/videsh-jobs.html` with
+candidates. This Hindi-only information page lists 15 roles from the supplied
+job cards. Each card includes its employer, location, salary, working
+hours, food, accommodation, visa, airfare, transportation, medical insurance,
+and overtime. Yusuf's plain-text
+candidate contact appears once at the top, below the page title, not in each
+card. Opening counts, processing time, passport-category details, lengthy
+disclaimers, and exchange-rate explanations are intentionally omitted.
+It has no application buttons, navigation links, introductory summary, or
+common compilation-date banner.
+There is no common job-conditions section. The entire page is readable without
+JavaScript.
+Cards form a single continuous list without country or job-category headings;
+each card retains its job title and location.
+Cards use a green accent, highlighted salary panel, and separated benefit
+fields. Mobile shows one card at a time in the normal page flow with subtle
+dividers between cards; wider screens use two columns. Smooth programmatic
+scrolling respects reduced-motion preferences; no forced scroll snapping,
+nested scrolling, or animation is used.
+
+The owner's candidate-facing benefit update specifies free accommodation for
+all roles and free food only for the 12 roles originally marked with a food
+allowance. Food remains unavailable for the building inspector, civil engineer,
+and carpet supervisor. Visa and airfare are displayed as "दिया जाएगा".
+The owner also specifies free transportation and medical insurance for all
+15 roles; both benefits are listed individually inside every card.
+
+The supplied cards are the source, not a live vacancy feed. Before sharing,
+confirm current availability and update the roles, salaries, hours,
+food arrangements and each card's terms in
+`videsh-jobs.html`. Salary periods, fees, qualifications, and contract lengths
+are not specified in the cards and must not be inferred. Keep the sitemap's
+modification date current when updating this page.
+
+Each stated salary also shows an indicative INR equivalent using ExchangeRate-API
+rates dated 26 December 2026: INR 24.785727 per SAR and INR 25.308775 per AED,
+rounded to the nearest INR 100. Rate provenance is recorded here, not on the
+candidate page. Refresh each card's INR amount and this documented rate and date
+together when changing the source salary or exchange-rate snapshot.
+No INR amount is inferred for salaries to be
+decided after interview. These are static estimates, not live exchange rates or
+guaranteed take-home pay.
+
 ## Cost: **₹0 (Completely FREE!)**
 
 Your website is already on GitHub. Now enable GitHub Pages:

@@ -1,0 +1,238 @@
+.vj-document {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+.videsh-jobs-page {
+    background: #f4f7f5;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.videsh-jobs-page .container {
+    max-width: 960px;
+    padding-inline: 20px;
+}
+
+.vj-header {
+    padding: 16px 0;
+    border-bottom: 1px solid #e2e8e4;
+    background: #ffffff;
+}
+
+.vj-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #244b36;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.vj-brand img {
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.vj-main {
+    padding: 24px 0 36px;
+}
+
+.vj-hero h1 {
+    color: #1c3326;
+    font-size: clamp(30px, 5vw, 40px);
+    line-height: 1.4;
+}
+
+.vj-contact {
+    margin-top: 16px;
+    padding: 18px 20px;
+    border: 1px solid #d2e5d9;
+    border-left: 4px solid #176749;
+    border-radius: 12px;
+    background: #eaf4ee;
+    color: #244b36;
+    font-size: 16px;
+}
+
+.vj-contact-number {
+    margin-top: 6px;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.vj-jobs {
+    margin-top: 28px;
+}
+
+.vj-section-heading h2 {
+    margin-bottom: 20px;
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+.vj-card-facts dt {
+    color: #536158;
+    font-size: 14px;
+}
+
+.vj-location,
+.vj-employer {
+    margin-top: 4px;
+    color: #536158;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.vj-grid {
+    display: grid;
+    gap: 36px 24px;
+}
+
+.vj-card {
+    position: relative;
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid #d9e5dd;
+    border-top: 4px solid #176749;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(28, 51, 38, 0.06);
+    scroll-margin-top: 20px;
+}
+
+.vj-card + .vj-card::before {
+    content: "";
+    position: absolute;
+    top: -22px;
+    left: 15%;
+    width: 70%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #a8c6b4, transparent);
+}
+
+.vj-card h3 {
+    color: #1c3326;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.vj-salary {
+    margin: 16px 0 0;
+    padding: 12px 14px 2px;
+    border-radius: 10px 10px 0 0;
+    background: #edf6f0;
+    color: #176749;
+    font-size: 15px;
+}
+
+.vj-salary strong {
+    font-size: 26px;
+}
+
+.vj-salary-pending strong {
+    font-size: 17px;
+}
+
+.vj-salary-inr {
+    margin-bottom: 16px;
+    padding: 0 14px 12px;
+    border-radius: 0 0 10px 10px;
+    background: #edf6f0;
+    color: #244b36;
+    font-size: 16px;
+}
+
+.vj-salary-inr strong {
+    font-size: 21px;
+}
+
+.vj-card-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8e4;
+}
+
+.vj-card-facts > div {
+    min-width: 0;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #f5f7f6;
+    overflow-wrap: anywhere;
+}
+
+.vj-card-facts .vj-fact-wide {
+    grid-column: 1 / -1;
+    background: transparent;
+    border-top: 1px solid #e2e8e4;
+    border-radius: 0;
+}
+
+.vj-card-facts dd {
+    font-weight: 600;
+}
+
+.vj-footer {
+    padding: 20px 0 calc(20px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid #e2e8e4;
+    color: #536158;
+    font-size: 14px;
+}
+
+@media (max-width: 359px) {
+    .videsh-jobs-page .container {
+        padding-inline: 14px;
+    }
+
+    .vj-card {
+        padding: 18px;
+    }
+
+    .vj-card-facts {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (min-width: 640px) {
+    .vj-main {
+        padding-top: 32px;
+    }
+
+    .vj-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vj-card:nth-child(2)::before {
+        content: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .vj-document {
+        scroll-behavior: auto;
+    }
+}
+
+@media print {
+    .videsh-jobs-page {
+        background: #ffffff;
+    }
+
+    .vj-grid {
+        display: block;
+    }
+
+    .vj-card {
+        margin-bottom: 20px;
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .vj-card::before {
+        content: none;
+    }
+}
