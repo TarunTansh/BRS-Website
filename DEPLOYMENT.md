@@ -1,5 +1,13 @@
 # 🚀 Deployment Guide - FREE with GitHub Pages
 
+## Homepage office addresses
+
+The English, Hindi, and Indonesian homepage contact sections list the
+owner-provided Lucknow, Mumbai, and Ballia office addresses. The Mumbai heading
+uses the short city label; its full address retains Ambernath and Thane.
+Keep all three language versions synchronized when
+an address changes. These addresses are not added to the overseas-jobs page.
+
 ## Candidate overseas-jobs page
 
 After deploying, share `https://bharatrojgarsewa.com/videsh-jobs.html` with
