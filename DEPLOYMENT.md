@@ -7,6 +7,13 @@ owner-provided Lucknow, Mumbai, and Ballia office addresses. The Mumbai heading
 uses the short city label; its full address retains Ambernath and Thane.
 Keep all three language versions synchronized when
 an address changes. These addresses are not added to the overseas-jobs page.
+Each homepage's existing Organization JSON-LD includes the same three office
+locations as Place entities with PostalAddress data and stable shared IDs.
+The Mumbai office's address locality remains Ambernath, Thane. Update the
+structured data alongside the visible addresses in all languages. Coordinates,
+opening hours, and office-specific phone numbers are omitted until confirmed.
+Structured data helps search engines understand locations; it does not create
+Google Business Profiles or guarantee local rankings or rich results.
 
 ## Candidate overseas-jobs page
 
