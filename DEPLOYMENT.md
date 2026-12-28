@@ -41,6 +41,9 @@ Validate the shared script using `node --test tests/analytics.test.cjs`.
 job-opening information page based on the owner-supplied Pune and updated
 Gujarat Tata Motors / Quess PDFs. Use Mahotsav / महोत्सव branding throughout,
 not mela / मेला. The edition label is "लखनऊ संस्करण — Jan 2027".
+The owner confirmed that this event is exclusively for Tata Motors jobs.
+The hero and sharing descriptions state this; Pune and Gujarat remain the
+job locations, separate from the Lucknow event venue.
 The owner confirmed the event details:
 Sunday, 10 January 2027, at Quess Corp, Office No. 704, 7th Floor,
 Ratan Square Building, Vidhan Sabha Marg, Lucknow. The nearest landmark is
