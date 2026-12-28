@@ -40,7 +40,7 @@ Validate the shared script using `node --test tests/analytics.test.cjs`.
 `https://bharatrojgarsewa.com/lucknow-intereview-details/` is a Hindi-first Lucknow
 job-opening information page based on the owner-supplied Pune and updated
 Gujarat Tata Motors / Quess PDFs. Use Mahotsav / महोत्सव branding throughout,
-not mela / मेला. The edition label is "लखनऊ संस्करण — Jan 2027".
+not mela / मेला. The edition label is "लखनऊ संस्करण — जनवरी 2027".
 The owner confirmed that this event is exclusively for Tata Motors jobs.
 The hero and sharing descriptions state this; Pune and Gujarat remain the
 job locations, separate from the Lucknow event venue.
@@ -51,14 +51,16 @@ Passport Seva Kendra, Vidhan Sabha Marg. The event venue Maps link is
 `https://maps.app.goo.gl/VD93LEzhUJ4sRCmz8`.
 The former generic city-edition directory was removed without a redirect,
 as requested by the owner.
-Four visible event-detail blocks show date, time, venue address, and Google
-Maps link. The owner-confirmed time is 9:30 AM to 5:30 PM.
+Three visible event-detail blocks show date, time, and venue address.
+The Google Maps button is part of the venue card, below the landmark.
+The owner-confirmed time is 9:30 AM to 5:30 PM.
 Do not invent a registration process. Plant and university addresses remain explicitly
 separate from the Lucknow Mahotsav venue.
 A resume-upload section below the event details links to the owner-supplied
 `https://resume.bharatrojgarsewa.com` in a new tab. Uploads are handled on that
-separate site, not by this static page; do not imply uploading is mandatory
-for attending the Mahotsav.
+separate site, not by this static page. The owner confirmed that resume
+upload is mandatory; the hero, upload section, and sharing descriptions
+must clearly state this requirement.
 The presentation prioritizes jobs, monthly payment, eligibility,
 work and benefits; diploma details are secondary, in an expandable section.
 The source describes paid on-the-job training, so retain the stipend label and

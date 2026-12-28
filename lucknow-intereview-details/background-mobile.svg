@@ -16,16 +16,18 @@
         </linearGradient>
     </defs>
     <path fill="url(#cream)" d="M0 0H390V844H0Z"/>
-    <g opacity="0.65">
-        <path fill="#ffdb9c" d="M0 0H390V135C300 80 250 150 150 100S45 65 0 110Z"/>
-        <path fill="url(#saffron)" d="M0 0H390V100C300 45 250 115 150 65S45 30 0 75Z"/>
-        <path fill="none" stroke="#fff" stroke-width="3" d="M0 78C45 33 50 18 150 68S300 48 390 103"/>
+    <g opacity="0.85" transform="translate(0 48)">
+        <path fill="url(#green)" d="M0 0H390V135C290 85 260 160 150 110S45 80 0 130Z"/>
+        <path fill="#fff" d="M0 0H390V113C290 63 260 138 150 88S45 58 0 108Z"/>
+        <path fill="#ffdc9c" d="M0 0H390V98C290 48 260 123 150 73S45 43 0 93Z"/>
+        <path fill="url(#saffron)" d="M0 0H390V80C290 30 260 105 150 55S45 25 0 75Z"/>
+        <path fill="none" stroke="#fff5de" stroke-width="3" d="M0 78C45 28 40 8 150 58S290 33 390 83"/>
     </g>
-    <g opacity="0.28">
+    <g opacity="0.45">
         <path fill="#b5eaa2" d="M0 745C130 815 280 800 390 675V844H0Z"/>
         <path fill="#7bd657" d="M0 780C130 840 280 825 390 720V844H0Z"/>
         <path fill="url(#green)" d="M0 810C130 855 280 850 390 765V844H0Z"/>
         <path fill="none" stroke="#fff" stroke-width="3" d="M0 780C130 840 280 825 390 720"/>
     </g>
-    <path fill="#137a28" opacity="0.13" d="M85 844V821H100V811H106V795H110V811H116V821H130V808H138Q145 795 152 808H160V821H177V807H183V785H188V807H194V821H208V807H216Q225 790 234 807H242V821H258V811H264V795H268V811H274V821H300V844Z"/>
+    <path fill="#137a28" opacity="0.3" d="M35 815V796H42V786H49V780H55V770H60V780H66V786H73V796H80V815H100V799H108V788H113V774H118V788H125V799H132V815H148V794H154V758H159V794H167V815H180V790H189Q198 772 207 790H216V815H230V790H236V758H241V790H248V815H260V797H269Q278 779 287 797H296V815H308V793H316V781H322V765H327V781H333V793H344V815Z"/>
 </svg>
