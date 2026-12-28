@@ -1,5 +1,39 @@
 # 🚀 Deployment Guide - FREE with GitHub Pages
 
+## Google Analytics 4
+
+All 34 standalone HTML pages load the shared `analytics.js` using measurement
+ID `G-8FQNEKGXCZ`. The embedded candidate-map animation is not separately
+instrumented, to avoid counting its iframe as another page view.
+Tracking runs only over HTTPS on `bharatrojgarsewa.com` and
+`www.bharatrojgarsewa.com`; local previews and embedded pages do not count.
+Global Privacy Control and Do Not Track signals disable this GA4 integration.
+
+The owner chose automatic loading without an Allow/Reject banner. This is a
+technical configuration, not confirmation of a lawful basis for all visitors.
+Reassess consent requirements before deployment and as applicable laws change.
+English and Indonesian privacy policies disclose analytics/cookies and controls.
+Google signals and advertising personalization are disabled.
+
+The integration sends one explicit `page_view`, `contact_click` (phone/email/
+WhatsApp method only), and `map_click`, with no form values or contact recipients.
+Page URLs omit queries/fragments; referrers include only the origin.
+Only allowlisted `utm_source`/`utm_medium` values are used, with the page path as
+the campaign name. Other campaign parameters are deliberately not collected.
+The ProveSource public counter remains independent and is not a GA4 report.
+
+Before publishing, in GA4 Admin > Data streams > this Web stream, disable
+Enhanced measurement to avoid additional automatic events and raw link/form/
+search URL collection beyond the shared script. Also leave Google signals and
+advertising personalization disabled in the property's settings. Automatic
+session and engagement events may still be recorded by GA4.
+
+After publishing, visit a production page and check Reports > Realtime.
+Use Pages and screens with Page path to isolate `/mahotsav-city-edition/`;
+standard reports may take 24–48 hours. A `contact_click` does not prove an
+actual call. Do not send local validation traffic to the production property.
+Validate the shared script using `node --test tests/analytics.test.cjs`.
+
 ## Tata Motors city-edition candidate page
 
 `https://bharatrojgarsewa.com/mahotsav-city-edition/` is a Hindi-first generic
