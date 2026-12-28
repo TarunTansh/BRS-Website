@@ -19,7 +19,7 @@ function setup(options = {}) {
         }
     }
     const window = {
-        location: new URL(options.url || 'https://bharatrojgarsewa.com/mahotsav-city-edition/'),
+        location: new URL(options.url || 'https://bharatrojgarsewa.com/mahotsav-lucknow-edition/'),
         doNotTrack: options.windowDoNotTrack
     };
     window.self = window;
@@ -80,12 +80,12 @@ test('does not collect query strings, fragments, or referrer paths', () => {
 
 test('supports recognized campaign source/medium without copying arbitrary parameters', () => {
     const instance = setup({
-        url: 'https://bharatrojgarsewa.com/mahotsav-city-edition/?utm_source=whatsapp&utm_medium=social&utm_campaign=PRIVATE'
+        url: 'https://bharatrojgarsewa.com/mahotsav-lucknow-edition/?utm_source=whatsapp&utm_medium=social&utm_campaign=PRIVATE'
     });
     const config = instance.calls().find(([command]) => command === 'config')[2];
     assert.equal(config.campaign_source, 'whatsapp');
     assert.equal(config.campaign_medium, 'social');
-    assert.equal(config.campaign_name, '/mahotsav-city-edition/');
+    assert.equal(config.campaign_name, '/mahotsav-lucknow-edition/');
     assert.doesNotMatch(JSON.stringify(instance.calls()), /PRIVATE/);
     const unknown = setup({ url: 'https://bharatrojgarsewa.com/?utm_source=PRIVATE&utm_medium=PRIVATE' });
     assert.doesNotMatch(JSON.stringify(unknown.calls()), /PRIVATE/);
@@ -131,7 +131,7 @@ test('tracks contact methods and maps, never contact recipients or map URLs', ()
     assert.doesNotMatch(JSON.stringify(instance.calls()), /93362|99933|private@example|PRIVATE/);
     for (const [, , params] of events) {
         assert.equal(params.send_to, 'G-8FQNEKGXCZ');
-        assert.equal(params.page_path, '/mahotsav-city-edition/');
+        assert.equal(params.page_path, '/mahotsav-lucknow-edition/');
         assert.equal(params.link_url, undefined);
     }
 });
