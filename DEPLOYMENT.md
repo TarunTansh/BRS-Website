@@ -61,6 +61,8 @@ A resume-upload section below the event details links to the owner-supplied
 separate site, not by this static page. The owner confirmed that resume
 upload is mandatory; the hero, upload section, and sharing descriptions
 must clearly state this requirement.
+Yusuf's assistance card is at the bottom of the page, with call and WhatsApp
+buttons using the same owner-confirmed number, +91 93362 24197.
 The presentation prioritizes jobs, monthly payment, eligibility,
 work and benefits; diploma details are secondary, in an expandable section.
 The source describes paid on-the-job training, so retain the stipend label and

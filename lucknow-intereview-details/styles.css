@@ -65,8 +65,12 @@ details[open] > summary { margin-bottom: 12px; }
 .contact { padding: 16px; border: 1px solid #f2d3b1; border-radius: 12px; background: #fff5e9; }
 .contact h2 { font-size: 19px; margin-bottom: 4px; }
 .contact p { font-size: 16px; margin-bottom: 10px; }
-.call-link, .resume-link { display: block; padding: 12px 8px; min-height: 48px; border-radius: 8px; background: var(--green); color: #fff; font-weight: 700; text-align: center; text-decoration: none; box-shadow: 0 3px 8px rgba(19, 122, 40, .15); }
-.call-link:hover, .resume-link:hover { background: var(--green-dark); }
+.contact-actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.call-link, .whatsapp-link, .resume-link { display: block; padding: 12px 8px; min-height: 48px; border-radius: 8px; background: var(--green); color: #fff; font-weight: 700; text-align: center; text-decoration: none; box-shadow: 0 3px 8px rgba(19, 122, 40, .15); }
+.contact-actions > a { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.contact-actions > a > span { min-width: 0; }
+.contact-icon { flex-shrink: 0; width: 20px; height: 20px; }
+.call-link:hover, .whatsapp-link:hover, .resume-link:hover { background: var(--green-dark); }
 .documents-scope { color: var(--green-dark); font-weight: 700; }
 .documents-reminder { padding: 12px 14px; border-radius: 8px; background: #fff3e6; color: var(--navy); }
 .document-list { list-style: none; padding: 0; }
@@ -96,10 +100,11 @@ footer { padding-block: 24px; margin-top: 28px; border-top: 1px solid #e0e7e2; c
 }
 @media (min-width: 600px) {
     .event-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .contact-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media print {
     :root { background: #fff; }
     body::before, body::after { display: none; }
     .card { margin-bottom: 20px; box-shadow: none; }
-    .call-link, .resume-link, .venue-map-link { background: transparent; color: var(--green-dark); box-shadow: none; }
+    .call-link, .whatsapp-link, .resume-link, .venue-map-link { background: transparent; color: var(--green-dark); box-shadow: none; }
 }
