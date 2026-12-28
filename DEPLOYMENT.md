@@ -20,7 +20,8 @@ WhatsApp method only), and `map_click`, with no form values or contact recipient
 Page URLs omit queries/fragments; referrers include only the origin.
 Only allowlisted `utm_source`/`utm_medium` values are used, with the page path as
 the campaign name. Other campaign parameters are deliberately not collected.
-The ProveSource public counter remains independent and is not a GA4 report.
+Public visitor counters have been removed site-wide; use GA4 page-path reports
+for visit counts.
 
 Before publishing, in GA4 Admin > Data streams > this Web stream, disable
 Enhanced measurement to avoid additional automatic events and raw link/form/
@@ -36,22 +37,28 @@ Validate the shared script using `node --test tests/analytics.test.cjs`.
 
 ## Tata Motors city-edition candidate page
 
-`https://bharatrojgarsewa.com/mahotsav-city-edition/` is a Hindi-first generic
+`https://bharatrojgarsewa.com/mahotsav-city-edition/` is a Hindi-first Lucknow
 job-opening information page based on the owner-supplied Pune and updated
 Gujarat Tata Motors / Quess PDFs. Use Mahotsav / महोत्सव branding throughout,
-not mela / मेला. It has no confirmed Mahotsav city, date, time,
-venue, or registration process. Plant and university addresses are explicitly
-not Mahotsav venues.
+not mela / मेला. The edition label is "लखनऊ संस्करण — Jan 2027".
+The owner confirmed the event details:
+Sunday, 10 January 2027, at Quess Corp, Office No. 704, 7th Floor,
+Ratan Square Building, Vidhan Sabha Marg, Lucknow. The nearest landmark is
+Passport Seva Kendra, Vidhan Sabha Marg. The event venue Maps link is
+`https://maps.app.goo.gl/VD93LEzhUJ4sRCmz8`.
 Four visible event-detail blocks show date, time, venue address, and Google
-Maps link as "to be shared soon", as requested by the owner. Replace these
-placeholders with confirmed details before directing candidates to attend.
-The Maps placeholder is plain text, not a broken link; add an actual anchor
-only once the correct event venue URL is supplied.
+Maps link. Only the time remains "to be shared soon"; do not invent it or a
+registration process. Plant and university addresses remain explicitly
+separate from the Lucknow Mahotsav venue.
+A resume-upload section below the event details links to the owner-supplied
+`https://resume.bharatrojgarsewa.com` in a new tab. Uploads are handled on that
+separate site, not by this static page; do not imply uploading is mandatory
+for attending the Mahotsav.
 The presentation prioritizes jobs, monthly payment, eligibility,
 work and benefits; diploma details are secondary, in an expandable section.
 The source describes paid on-the-job training, so retain the stipend label and
 do not imply permanent employment or unconditional salary.
-The owner requested omitting Quess branding from the candidate-facing page;
+Quess appears only as the owner-confirmed event venue, not as job branding;
 this does not establish direct Tata Motors employment.
 Do not add Event or JobPosting markup until suitable verified
 event/vacancy information is available.
@@ -73,19 +80,17 @@ The mobile-first layout is a single readable column with payment and eligibility
 visible in each job card. Yusuf's call link appears near the top. Plant
 addresses/maps, the full ITI trade list, and diploma details are expandable
 without JavaScript. No source job details are removed by this simplification.
-The footer uses the same external ProveSrc visitor-counter script and
-configuration as the existing Mahotsav companies page. Only the counter
-requires that third-party service; all candidate information remains readable
-if it is blocked or unavailable. The counter is hidden when printing.
+Neither this page nor the Mahotsav companies page loads a public visitor
+counter. All candidate information remains readable without JavaScript.
 Visual styling uses blue headings, white cards on a light background, green
 payment/contact highlights, and a separated document checklist for both job
 locations. Keep the single-column layout and readable mobile font sizes.
 The owner-confirmed notice states that the Mahotsav is completely free.
 This refers to the event, not the subsidized canteen and transport at the jobs.
 
-Once event details are confirmed, create separate city/date pages using the
-same layout and verified job details. Keep this generic page distinct from
-those event-specific pages; update metadata and sitemap when publishing them.
+For later events, create separate city/date pages using the same layout and
+verified job details. Keep this URL specific to the 10 January 2027 Lucknow
+event; update metadata and sitemap when publishing additional pages.
 
 ## Homepage office addresses
 

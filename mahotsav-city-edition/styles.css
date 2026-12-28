@@ -51,8 +51,8 @@ details[open] > summary { margin-bottom: 12px; }
 .contact { padding: 16px; border: 1px solid #d1e5d9; border-radius: 12px; background: #eaf4ee; }
 .contact h2 { font-size: 19px; margin-bottom: 4px; }
 .contact p { font-size: 16px; margin-bottom: 10px; }
-.call-link { display: block; padding: 12px 8px; min-height: 48px; border-radius: 8px; background: #176749; color: #fff; font-weight: 700; text-align: center; text-decoration: none; box-shadow: 0 3px 8px rgba(23, 103, 73, .15); }
-.call-link:hover { background: #135438; }
+.call-link, .resume-link { display: block; padding: 12px 8px; min-height: 48px; border-radius: 8px; background: #176749; color: #fff; font-weight: 700; text-align: center; text-decoration: none; box-shadow: 0 3px 8px rgba(23, 103, 73, .15); }
+.call-link:hover, .resume-link:hover { background: #135438; }
 .documents-scope { color: #176749; font-weight: 700; }
 .documents-reminder { padding: 12px 14px; border-radius: 8px; background: #edf3fa; color: #183a5d; }
 .document-list { list-style: none; padding: 0; }
@@ -60,7 +60,6 @@ details[open] > summary { margin-bottom: 12px; }
 .document-list li::before { content: ""; position: absolute; left: 0; top: 23px; width: 10px; height: 10px; border: 2px solid #176749; border-radius: 50%; background: #e9f5ee; }
 .document-list li:last-child { border-bottom: 0; }
 footer { padding-block: 24px; margin-top: 28px; border-top: 1px solid #e0e7e2; color: #536158; font-size: 16px; }
-.visitor-counter { margin-top: 12px; }
 @media (max-width: 359px) {
     .shell { padding-inline: 14px; }
     .card { padding: 16px; }
@@ -71,6 +70,5 @@ footer { padding-block: 24px; margin-top: 28px; border-top: 1px solid #e0e7e2; c
 @media print {
     :root { background: #fff; }
     .card { margin-bottom: 20px; box-shadow: none; }
-    .call-link { background: transparent; color: #176749; box-shadow: none; }
-    .visitor-counter { display: none; }
+    .call-link, .resume-link { background: transparent; color: #176749; box-shadow: none; }
 }
