@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" preserveAspectRatio="none">
+    <defs>
+        <radialGradient id="cream" cx="48%" cy="42%" r="80%">
+            <stop offset="0" stop-color="#fff"/>
+            <stop offset="0.65" stop-color="#fffdf8"/>
+            <stop offset="1" stop-color="#ffe8be"/>
+        </radialGradient>
+        <linearGradient id="saffron" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#ffb132"/>
+            <stop offset="0.6" stop-color="#ff8a00"/>
+            <stop offset="1" stop-color="#ffd99a"/>
+        </linearGradient>
+        <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#b0e890"/>
+            <stop offset="1" stop-color="#138808"/>
+        </linearGradient>
+    </defs>
+    <path fill="url(#cream)" d="M0 0H390V844H0Z"/>
+    <g opacity="0.65">
+        <path fill="#ffdb9c" d="M0 0H390V135C300 80 250 150 150 100S45 65 0 110Z"/>
+        <path fill="url(#saffron)" d="M0 0H390V100C300 45 250 115 150 65S45 30 0 75Z"/>
+        <path fill="none" stroke="#fff" stroke-width="3" d="M0 78C45 33 50 18 150 68S300 48 390 103"/>
+    </g>
+    <g opacity="0.28">
+        <path fill="#b5eaa2" d="M0 745C130 815 280 800 390 675V844H0Z"/>
+        <path fill="#7bd657" d="M0 780C130 840 280 825 390 720V844H0Z"/>
+        <path fill="url(#green)" d="M0 810C130 855 280 850 390 765V844H0Z"/>
+        <path fill="none" stroke="#fff" stroke-width="3" d="M0 780C130 840 280 825 390 720"/>
+    </g>
+    <path fill="#137a28" opacity="0.13" d="M85 844V821H100V811H106V795H110V811H116V821H130V808H138Q145 795 152 808H160V821H177V807H183V785H188V807H194V821H208V807H216Q225 790 234 807H242V821H258V811H264V795H268V811H274V821H300V844Z"/>
+</svg>
