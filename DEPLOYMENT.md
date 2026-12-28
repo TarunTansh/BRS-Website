@@ -30,14 +30,14 @@ advertising personalization disabled in the property's settings. Automatic
 session and engagement events may still be recorded by GA4.
 
 After publishing, visit a production page and check Reports > Realtime.
-Use Pages and screens with Page path to isolate `/mahotsav-lucknow-edition/`;
+Use Pages and screens with Page path to isolate `/lucknow-intereview-details/`;
 standard reports may take 24–48 hours. A `contact_click` does not prove an
 actual call. Do not send local validation traffic to the production property.
 Validate the shared script using `node --test tests/analytics.test.cjs`.
 
 ## Tata Motors Lucknow-edition candidate page
 
-`https://bharatrojgarsewa.com/mahotsav-lucknow-edition/` is a Hindi-first Lucknow
+`https://bharatrojgarsewa.com/lucknow-intereview-details/` is a Hindi-first Lucknow
 job-opening information page based on the owner-supplied Pune and updated
 Gujarat Tata Motors / Quess PDFs. Use Mahotsav / महोत्सव branding throughout,
 not mela / मेला. The edition label is "लखनऊ संस्करण — Jan 2027".
@@ -49,8 +49,8 @@ Passport Seva Kendra, Vidhan Sabha Marg. The event venue Maps link is
 The former generic city-edition directory was removed without a redirect,
 as requested by the owner.
 Four visible event-detail blocks show date, time, venue address, and Google
-Maps link. Only the time remains "to be shared soon"; do not invent it or a
-registration process. Plant and university addresses remain explicitly
+Maps link. The owner-confirmed time is 9:30 AM to 5:30 PM.
+Do not invent a registration process. Plant and university addresses remain explicitly
 separate from the Lucknow Mahotsav venue.
 A resume-upload section below the event details links to the owner-supplied
 `https://resume.bharatrojgarsewa.com` in a new tab. Uploads are handled on that
