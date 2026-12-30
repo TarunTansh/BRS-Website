@@ -35,6 +35,24 @@ standard reports may take 24–48 hours. A `contact_click` does not prove an
 actual call. Do not send local validation traffic to the production property.
 Validate the shared script using `node --test tests/analytics.test.cjs`.
 
+## ReadyAssist service-partner page
+
+`/readyassist-partner/` is a mobile-first Hindi BRS information page, linked
+from the Hindi career-guides page and included in the sitemap. The supplied
+poster is a visual reference, not proof of an official BRS–ReadyAssist tie-up.
+The page directs visitors to the official Mec+ app and information page,
+without a BRS WhatsApp guidance or vendor-registration block.
+Mec+ is a service-partner workflow, not
+a guaranteed salaried vacancy. Do not promise income, orders, free onboarding,
+or approval. Network and earnings figures are attributed company claims.
+The simplified page introduces ReadyAssist to first-time visitors: what the
+company does and what a service partner means, why join, and how to get started.
+The hero leads to the explanation, not an app-install pitch. Mec+ is introduced
+as the partner tool only in the final section. App-store links and registration videos
+come from ReadyAssist's official Mec+ page. Do not promise one-minute approval
+or completed onboarding. The shared analytics script is included;
+no application data or payment is collected locally.
+
 ## Tata Motors Lucknow-edition candidate page
 
 `https://bharatrojgarsewa.com/lucknow-intereview-details/` is a Hindi-first Lucknow
