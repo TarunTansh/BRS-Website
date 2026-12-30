@@ -40,8 +40,11 @@ Validate the shared script using `node --test tests/analytics.test.cjs`.
 `/readyassist-partner/` is a mobile-first Hindi BRS information page, linked
 from the Hindi career-guides page and included in the sitemap. The supplied
 poster is a visual reference, not proof of an official BRS–ReadyAssist tie-up.
-The page directs visitors to the official Mec+ app and information page,
-without a BRS WhatsApp guidance or vendor-registration block.
+The page directs visitors to the official Mec+ app and information page.
+Yusuf's BRS assistance card is at the bottom with call and WhatsApp buttons
+using +91 93362 24197, including the existing call icon and licensed WhatsApp
+logo. It is not a ReadyAssist customer-support number. The former generic
+BRS guidance and vendor-registration block is not included.
 Mec+ is a service-partner workflow, not
 a guaranteed salaried vacancy. Do not promise income, orders, free onboarding,
 or approval. Network and earnings figures are attributed company claims.
