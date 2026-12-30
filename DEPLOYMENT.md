@@ -46,14 +46,27 @@ using +91 93362 24197, including the existing call icon and licensed WhatsApp
 logo. It is not a ReadyAssist customer-support number. The former generic
 BRS guidance and vendor-registration block is not included.
 Mec+ is a service-partner workflow, not
-a guaranteed salaried vacancy. Do not promise income, orders, free onboarding,
+a guaranteed salaried vacancy. Do not promise guaranteed income, order volumes, free onboarding,
 or approval. Network and earnings figures are attributed company claims.
 The simplified page introduces ReadyAssist to first-time visitors: what the
 company does and what a service partner means, why join, and how to get started.
 The hero leads to the explanation, not an app-install pitch. Mec+ is introduced
 as the partner tool only in the final section. App-store links and registration videos
-come from ReadyAssist's official Mec+ page. Do not promise one-minute approval
-or completed onboarding. The shared analytics script is included;
+come from ReadyAssist's official Mec+ page. The owner confirmed that in-app
+registration can be completed in one minute; this does not promise one-minute
+ReadyAssist approval or completed onboarding. The owner also confirmed that
+partners start receiving work after registration; the page relates this to
+their service area and skills, without promising an order volume.
+The owner-supplied partner infographic adds service categories (including
+AC minor repairs, battery/tyre replacement, emergency fuel, and key unlock)
+and technical/operational support and long-term business opportunities.
+These appear within the existing about/benefits sections; no WhatsApp message,
+example, or prefilled text is added. Yusuf's contact links remain unchanged.
+The About section displays the owner-supplied ReadyAssist statistics:
+3.0M+ vehicles served, 19K+ pincodes covered, 11K+ service partners, and
+4.0M+ subscribed users. Preserve these distinct metrics and attribute them
+to ReadyAssist; do not present them as independently audited figures.
+The shared analytics script is included;
 no application data or payment is collected locally.
 
 ## Tata Motors Lucknow-edition candidate page
